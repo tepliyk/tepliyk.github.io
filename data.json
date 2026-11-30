@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-11-28T12:10:28+02:00",
+    "generated_at": "2026-11-30T12:10:31+02:00",
     "links": {
         "telegram": "https://t.me/nebo_blyzhche",
         "astrobin": "https://app.astrobin.com/u/nebo_blyzhche",
@@ -9,10 +9,10 @@
     "totals": {
         "objects": 67,
         "done": 4,
-        "progress": 38,
-        "todo": 25,
-        "nights": 74,
-        "deep_hours": 185.6,
+        "progress": 40,
+        "todo": 23,
+        "nights": 76,
+        "deep_hours": 192.8,
         "first_night": "2026-08-12",
         "photos": 50
     },
@@ -320,8 +320,8 @@
                 "en_auto": false
             },
             "shooting": {
-                "sessions": 12,
-                "frames": 324,
+                "sessions": 13,
+                "frames": 354,
                 "exposures": [
                     60,
                     120,
@@ -336,7 +336,7 @@
                 ],
                 "nights_by_month": {
                     "2026-10": 1,
-                    "2026-11": 5
+                    "2026-11": 6
                 },
                 "night_dates": [
                     "2026-10-25",
@@ -344,7 +344,8 @@
                     "2026-11-07",
                     "2026-11-10",
                     "2026-11-11",
-                    "2026-11-19"
+                    "2026-11-19",
+                    "2026-11-29"
                 ],
                 "longest_night_sec": 8400,
                 "longest_night": "2026-11-19"
@@ -573,7 +574,7 @@
             },
             "difficulty": "easy",
             "target_min": 60,
-            "percent": 75,
+            "percent": 76,
             "status": "progress"
         },
         {
@@ -841,7 +842,7 @@
             },
             "difficulty": "easy",
             "target_min": 60,
-            "percent": 64,
+            "percent": 65,
             "status": "progress"
         },
         {
@@ -907,7 +908,7 @@
             },
             "difficulty": "easy",
             "target_min": 60,
-            "percent": 59,
+            "percent": 60,
             "status": "progress"
         },
         {
@@ -1026,6 +1027,71 @@
             "difficulty": "easy",
             "target_min": 60,
             "percent": 48,
+            "status": "progress"
+        },
+        {
+            "id": 36,
+            "slug": "m51",
+            "designation": "M 51",
+            "name": "Галактика Вир",
+            "type": "galaxy",
+            "constellation": "Гончі Пси",
+            "nights": 1,
+            "integration_sec": 17220,
+            "first": "2026-11-29",
+            "last": "2026-11-29",
+            "text": {
+                "description_uk": "Галактика Вир у Гончих Псах, перша галактика, у якої побачили спіральну структуру: лорд Росс замалював її рукави 1845 року у велетенський телескоп. Ми дивимось на неї плазом, і рукави розгорнуті як на схемі. На кінці одного з них повисла менша галактика NGC 5195, яка пролетіла крізь диск Виру кілька сотень мільйонів років тому і саме цим збурила його спіраль.",
+                "description_en": "The Whirlpool Galaxy in Canes Venatici, the first galaxy in which spiral structure was seen: Lord Rosse sketched its arms in 1845 with a giant telescope. We view it face-on, and the arms are laid out like a diagram. At the end of one arm hangs the smaller galaxy NGC 5195, which passed through the Whirlpool's disk a few hundred million years ago and in doing so stirred up its spiral.",
+                "story_uk": null,
+                "story_en": null,
+                "distance_ly": 23000000,
+                "angular_size": "11′ × 7′",
+                "en_auto": false
+            },
+            "shooting": {
+                "sessions": 1,
+                "frames": 295,
+                "exposures": [
+                    60
+                ],
+                "filters": [
+                    "Без фільтра"
+                ],
+                "telescopes": [
+                    "DWARF Mini"
+                ],
+                "nights_by_month": {
+                    "2026-11": 1
+                },
+                "night_dates": [
+                    "2026-11-28"
+                ],
+                "longest_night_sec": 17220,
+                "longest_night": "2026-11-28"
+            },
+            "photo": {
+                "title": "M 51 — Галактика Вир, кроп 900 (v2)",
+                "img": "img/m51.jpg",
+                "thumb": "img/m51_t.jpg",
+                "webp": "img/m51.webp",
+                "thumb_webp": "img/m51_t.webp",
+                "w": 900,
+                "h": 600,
+                "date": "2026-11-29",
+                "astrobin": null
+            },
+            "flyby": {
+                "loop": "vid/m51.mp4",
+                "poster": "vid/m51.jpg",
+                "w": 540,
+                "h": 816,
+                "youtube": null,
+                "tiktok": null
+            },
+            "difficulty": "hard",
+            "target_min": 480,
+            "percent": 43,
             "status": "progress"
         },
         {
@@ -1298,78 +1364,6 @@
             "status": "progress"
         },
         {
-            "id": 33,
-            "slug": "ic-443",
-            "designation": "IC 443",
-            "name": "Туманність Медуза",
-            "type": "nebula",
-            "constellation": "Близнята",
-            "nights": 6,
-            "integration_sec": 26220,
-            "first": "2026-09-09",
-            "last": "2026-09-26",
-            "text": {
-                "description_uk": "Туманність Медуза у Близнятах, залишок наднової, яка спалахнула приблизно тридцять тисяч років тому. Ударна хвиля досі розходиться крізь міжзоряний газ і змушує його світитись; там, де вона наштовхнулась на щільнішу хмару, волокна яскравіші, і саме вони утворюють «щупальця» медузи. У центрі залишку нейтронна зоря, яку виявили за рентгенівським випромінюванням.",
-                "description_en": "The Jellyfish Nebula in Gemini, the remnant of a supernova that exploded roughly thirty thousand years ago. The shock wave is still spreading through interstellar gas and making it glow; where it ran into a denser cloud the filaments are brighter, and those form the jellyfish's 'tentacles'. At the centre of the remnant is a neutron star, found by its X-ray emission.",
-                "story_uk": "Сім сесій на дуобанді з витримками 180, 90 і 60 секунд: Медуза була полігоном, на якому підбирав витримку для міського неба, бо тридцятисекундні й шістдесятисекундні кадри майже не бракуються, а трихвилинні часто. Волокна й закручений край з боку щільної хмари вийшли чітко, об'єкт у челенджі закрито.",
-                "story_en": "Seven dual-band sessions with exposures of 180, 90 and 60 seconds: the Jellyfish was the testing ground for choosing exposure under a city sky, since 30- and 60-second frames are almost never rejected while three-minute ones often are. The filaments and the curled edge facing the dense cloud came out crisp; the object is closed in the challenge.",
-                "distance_ly": 5000,
-                "angular_size": "≈ 50′",
-                "en_auto": false
-            },
-            "shooting": {
-                "sessions": 7,
-                "frames": 425,
-                "exposures": [
-                    60,
-                    90,
-                    180
-                ],
-                "filters": [
-                    "Dual-band (Ha/OIII)"
-                ],
-                "telescopes": [
-                    "DWARF Mini"
-                ],
-                "nights_by_month": {
-                    "2026-09": 6
-                },
-                "night_dates": [
-                    "2026-09-08",
-                    "2026-09-09",
-                    "2026-09-17",
-                    "2026-09-18",
-                    "2026-09-19",
-                    "2026-09-25"
-                ],
-                "longest_night_sec": 9390,
-                "longest_night": "2026-09-25"
-            },
-            "photo": {
-                "title": "Туманність Медуза (IC 443) — шість ночей, 7 год 44 хв",
-                "img": "img/ic-443.jpg",
-                "thumb": "img/ic-443_t.jpg",
-                "webp": "img/ic-443.webp",
-                "thumb_webp": "img/ic-443_t.webp",
-                "w": 1800,
-                "h": 999,
-                "date": "2026-09-26",
-                "astrobin": "https://app.astrobin.com/i/jivp2v"
-            },
-            "flyby": {
-                "loop": "vid/ic-443.mp4",
-                "poster": "vid/ic-443.jpg",
-                "w": 540,
-                "h": 816,
-                "youtube": "https://www.youtube.com/shorts/l7_X-4debOg",
-                "tiktok": "https://www.tiktok.com/@nebo_blyzhche/video/7705482500805545237"
-            },
-            "difficulty": "hard",
-            "target_min": 360,
-            "percent": 36,
-            "status": "progress"
-        },
-        {
             "id": 24,
             "slug": "m37",
             "designation": "M 37",
@@ -1431,7 +1425,7 @@
             },
             "difficulty": "easy",
             "target_min": 60,
-            "percent": 35,
+            "percent": 36,
             "status": "progress"
         },
         {
@@ -1496,7 +1490,79 @@
             },
             "difficulty": "easy",
             "target_min": 60,
-            "percent": 35,
+            "percent": 36,
+            "status": "progress"
+        },
+        {
+            "id": 33,
+            "slug": "ic-443",
+            "designation": "IC 443",
+            "name": "Туманність Медуза",
+            "type": "nebula",
+            "constellation": "Близнята",
+            "nights": 6,
+            "integration_sec": 26220,
+            "first": "2026-09-09",
+            "last": "2026-09-26",
+            "text": {
+                "description_uk": "Туманність Медуза у Близнятах, залишок наднової, яка спалахнула приблизно тридцять тисяч років тому. Ударна хвиля досі розходиться крізь міжзоряний газ і змушує його світитись; там, де вона наштовхнулась на щільнішу хмару, волокна яскравіші, і саме вони утворюють «щупальця» медузи. У центрі залишку нейтронна зоря, яку виявили за рентгенівським випромінюванням.",
+                "description_en": "The Jellyfish Nebula in Gemini, the remnant of a supernova that exploded roughly thirty thousand years ago. The shock wave is still spreading through interstellar gas and making it glow; where it ran into a denser cloud the filaments are brighter, and those form the jellyfish's 'tentacles'. At the centre of the remnant is a neutron star, found by its X-ray emission.",
+                "story_uk": "Сім сесій на дуобанді з витримками 180, 90 і 60 секунд: Медуза була полігоном, на якому підбирав витримку для міського неба, бо тридцятисекундні й шістдесятисекундні кадри майже не бракуються, а трихвилинні часто. Волокна й закручений край з боку щільної хмари вийшли чітко, об'єкт у челенджі закрито.",
+                "story_en": "Seven dual-band sessions with exposures of 180, 90 and 60 seconds: the Jellyfish was the testing ground for choosing exposure under a city sky, since 30- and 60-second frames are almost never rejected while three-minute ones often are. The filaments and the curled edge facing the dense cloud came out crisp; the object is closed in the challenge.",
+                "distance_ly": 5000,
+                "angular_size": "≈ 50′",
+                "en_auto": false
+            },
+            "shooting": {
+                "sessions": 7,
+                "frames": 425,
+                "exposures": [
+                    60,
+                    90,
+                    180
+                ],
+                "filters": [
+                    "Dual-band (Ha/OIII)"
+                ],
+                "telescopes": [
+                    "DWARF Mini"
+                ],
+                "nights_by_month": {
+                    "2026-09": 6
+                },
+                "night_dates": [
+                    "2026-09-08",
+                    "2026-09-09",
+                    "2026-09-17",
+                    "2026-09-18",
+                    "2026-09-19",
+                    "2026-09-25"
+                ],
+                "longest_night_sec": 9390,
+                "longest_night": "2026-09-25"
+            },
+            "photo": {
+                "title": "Туманність Медуза (IC 443) — шість ночей, 7 год 44 хв",
+                "img": "img/ic-443.jpg",
+                "thumb": "img/ic-443_t.jpg",
+                "webp": "img/ic-443.webp",
+                "thumb_webp": "img/ic-443_t.webp",
+                "w": 1800,
+                "h": 999,
+                "date": "2026-09-26",
+                "astrobin": "https://app.astrobin.com/i/jivp2v"
+            },
+            "flyby": {
+                "loop": "vid/ic-443.mp4",
+                "poster": "vid/ic-443.jpg",
+                "w": 540,
+                "h": 816,
+                "youtube": "https://www.youtube.com/shorts/l7_X-4debOg",
+                "tiktok": "https://www.tiktok.com/@nebo_blyzhche/video/7713273493298744628"
+            },
+            "difficulty": "hard",
+            "target_min": 360,
+            "percent": 36,
             "status": "progress"
         },
         {
@@ -1561,7 +1627,7 @@
             },
             "difficulty": "easy",
             "target_min": 60,
-            "percent": 34,
+            "percent": 35,
             "status": "progress"
         },
         {
@@ -1954,6 +2020,79 @@
             "status": "progress"
         },
         {
+            "id": 123,
+            "slug": "ngc-1491",
+            "designation": "NGC 1491",
+            "name": "Емісійна туманність NGC 1491",
+            "type": "nebula",
+            "constellation": "Per",
+            "nights": 6,
+            "integration_sec": 15600,
+            "first": "2026-10-22",
+            "last": "2026-11-29",
+            "text": {
+                "description_uk": null,
+                "description_en": null,
+                "story_uk": null,
+                "story_en": null,
+                "distance_ly": null,
+                "angular_size": null,
+                "en_auto": false
+            },
+            "shooting": {
+                "sessions": 6,
+                "frames": 400,
+                "exposures": [
+                    60,
+                    120
+                ],
+                "filters": [
+                    "Dual-band (Ha/OIII)",
+                    "Без фільтра"
+                ],
+                "telescopes": [
+                    "DWARF Mini"
+                ],
+                "nights_by_month": {
+                    "2026-10": 4,
+                    "2026-11": 2
+                },
+                "night_dates": [
+                    "2026-10-22",
+                    "2026-10-24",
+                    "2026-10-25",
+                    "2026-10-26",
+                    "2026-11-06",
+                    "2026-11-29"
+                ],
+                "longest_night_sec": 6000,
+                "longest_night": "2026-10-24"
+            },
+            "photo": {
+                "title": "NGC 1491 Скам'янілий слід · v4f кроп для Telegram (269×60 с)",
+                "img": "img/ngc-1491.jpg",
+                "thumb": "img/ngc-1491_t.jpg",
+                "webp": "img/ngc-1491.webp",
+                "thumb_webp": "img/ngc-1491_t.webp",
+                "w": 1260,
+                "h": 945,
+                "date": "2026-10-26",
+                "astrobin": null
+            },
+            "flyby": {
+                "loop": "vid/ngc-1491.mp4",
+                "poster": "vid/ngc-1491.jpg",
+                "w": 540,
+                "h": 816,
+                "youtube": null,
+                "tiktok": null
+            },
+            "difficulty": null,
+            "target_min": 240,
+            "percent": 25,
+            "status": "progress"
+        },
+        {
             "id": 20,
             "slug": "m1",
             "designation": "M 1",
@@ -2284,6 +2423,76 @@
             "status": "progress"
         },
         {
+            "id": 35,
+            "slug": "m78",
+            "designation": "M 78",
+            "name": "Відбивна туманність",
+            "type": "nebula",
+            "constellation": "Оріон",
+            "nights": 4,
+            "integration_sec": 11670,
+            "first": "2026-10-08",
+            "last": "2026-11-29",
+            "text": {
+                "description_uk": "M78 в Оріоні, найяскравіша відбивна туманність неба: хмара пилу, яка не світиться сама, а відбиває блакитне світло двох молодих зір усередині. Вона частина величезної хмари Оріона, тієї самої, з якої народилась Велика туманність. На знімках М78 нагадує туманний привид з двома очима, а навколо неї темні смуги пилу, крізь які зорі ледь просвічують.",
+                "description_en": "M78 in Orion, the brightest reflection nebula in the sky: a cloud of dust that does not shine by itself but reflects the blue light of two young stars inside it. It is part of the huge Orion cloud, the same one the Great Nebula was born from. In photographs M78 resembles a hazy ghost with two eyes, surrounded by dark dust lanes through which the stars barely show.",
+                "story_uk": null,
+                "story_en": null,
+                "distance_ly": 1600,
+                "angular_size": "8′ × 6′",
+                "en_auto": false
+            },
+            "shooting": {
+                "sessions": 5,
+                "frames": 391,
+                "exposures": [
+                    30,
+                    60
+                ],
+                "filters": [
+                    "Без фільтра"
+                ],
+                "telescopes": [
+                    "DWARF Mini"
+                ],
+                "nights_by_month": {
+                    "2026-10": 2,
+                    "2026-11": 2
+                },
+                "night_dates": [
+                    "2026-10-07",
+                    "2026-10-08",
+                    "2026-11-22",
+                    "2026-11-29"
+                ],
+                "longest_night_sec": 4860,
+                "longest_night": "2026-11-22"
+            },
+            "photo": {
+                "title": "M 78: три ночі, 2 год 10 хв (кроп 900, v3)",
+                "img": "img/m78.jpg",
+                "thumb": "img/m78_t.jpg",
+                "webp": "img/m78.webp",
+                "thumb_webp": "img/m78_t.webp",
+                "w": 900,
+                "h": 600,
+                "date": "2026-11-22",
+                "astrobin": "https://app.astrobin.com/i/epn5rl"
+            },
+            "flyby": {
+                "loop": "vid/m78.mp4",
+                "poster": "vid/m78.jpg",
+                "w": 540,
+                "h": 816,
+                "youtube": null,
+                "tiktok": null
+            },
+            "difficulty": "very_hard",
+            "target_min": 480,
+            "percent": 20,
+            "status": "progress"
+        },
+        {
             "id": 84,
             "slug": "m-97",
             "designation": "M 97",
@@ -2421,151 +2630,11 @@
                 "w": 540,
                 "h": 816,
                 "youtube": null,
-                "tiktok": null
+                "tiktok": "https://www.tiktok.com/@nebo_blyzhche/video/7713659080455261460"
             },
             "difficulty": "hard",
             "target_min": 480,
             "percent": 17,
-            "status": "progress"
-        },
-        {
-            "id": 123,
-            "slug": "ngc-1491",
-            "designation": "NGC 1491",
-            "name": "Емісійна туманність NGC 1491",
-            "type": "nebula",
-            "constellation": "Per",
-            "nights": 5,
-            "integration_sec": 14160,
-            "first": "2026-10-22",
-            "last": "2026-11-06",
-            "text": {
-                "description_uk": null,
-                "description_en": null,
-                "story_uk": null,
-                "story_en": null,
-                "distance_ly": null,
-                "angular_size": null,
-                "en_auto": false
-            },
-            "shooting": {
-                "sessions": 5,
-                "frames": 388,
-                "exposures": [
-                    60,
-                    120
-                ],
-                "filters": [
-                    "Dual-band (Ha/OIII)"
-                ],
-                "telescopes": [
-                    "DWARF Mini"
-                ],
-                "nights_by_month": {
-                    "2026-10": 4,
-                    "2026-11": 1
-                },
-                "night_dates": [
-                    "2026-10-22",
-                    "2026-10-24",
-                    "2026-10-25",
-                    "2026-10-26",
-                    "2026-11-06"
-                ],
-                "longest_night_sec": 6000,
-                "longest_night": "2026-10-24"
-            },
-            "photo": {
-                "title": "NGC 1491 Скам'янілий слід · v4f кроп для Telegram (269×60 с)",
-                "img": "img/ngc-1491.jpg",
-                "thumb": "img/ngc-1491_t.jpg",
-                "webp": "img/ngc-1491.webp",
-                "thumb_webp": "img/ngc-1491_t.webp",
-                "w": 1260,
-                "h": 945,
-                "date": "2026-10-26",
-                "astrobin": null
-            },
-            "flyby": {
-                "loop": "vid/ngc-1491.mp4",
-                "poster": "vid/ngc-1491.jpg",
-                "w": 540,
-                "h": 816,
-                "youtube": null,
-                "tiktok": null
-            },
-            "difficulty": null,
-            "target_min": 240,
-            "percent": 15,
-            "status": "progress"
-        },
-        {
-            "id": 35,
-            "slug": "m78",
-            "designation": "M 78",
-            "name": "Відбивна туманність",
-            "type": "nebula",
-            "constellation": "Оріон",
-            "nights": 3,
-            "integration_sec": 7650,
-            "first": "2026-10-08",
-            "last": "2026-11-22",
-            "text": {
-                "description_uk": "M78 в Оріоні, найяскравіша відбивна туманність неба: хмара пилу, яка не світиться сама, а відбиває блакитне світло двох молодих зір усередині. Вона частина величезної хмари Оріона, тієї самої, з якої народилась Велика туманність. На знімках М78 нагадує туманний привид з двома очима, а навколо неї темні смуги пилу, крізь які зорі ледь просвічують.",
-                "description_en": "M78 in Orion, the brightest reflection nebula in the sky: a cloud of dust that does not shine by itself but reflects the blue light of two young stars inside it. It is part of the huge Orion cloud, the same one the Great Nebula was born from. In photographs M78 resembles a hazy ghost with two eyes, surrounded by dark dust lanes through which the stars barely show.",
-                "story_uk": null,
-                "story_en": null,
-                "distance_ly": 1600,
-                "angular_size": "8′ × 6′",
-                "en_auto": false
-            },
-            "shooting": {
-                "sessions": 3,
-                "frames": 274,
-                "exposures": [
-                    30,
-                    60
-                ],
-                "filters": [
-                    "Без фільтра"
-                ],
-                "telescopes": [
-                    "DWARF Mini"
-                ],
-                "nights_by_month": {
-                    "2026-10": 2,
-                    "2026-11": 1
-                },
-                "night_dates": [
-                    "2026-10-07",
-                    "2026-10-08",
-                    "2026-11-22"
-                ],
-                "longest_night_sec": 4860,
-                "longest_night": "2026-11-22"
-            },
-            "photo": {
-                "title": "M 78: три ночі, 2 год 10 хв (кроп 900, v3)",
-                "img": "img/m78.jpg",
-                "thumb": "img/m78_t.jpg",
-                "webp": "img/m78.webp",
-                "thumb_webp": "img/m78_t.webp",
-                "w": 900,
-                "h": 600,
-                "date": "2026-11-22",
-                "astrobin": "https://app.astrobin.com/i/epn5rl"
-            },
-            "flyby": {
-                "loop": "vid/m78.mp4",
-                "poster": "vid/m78.jpg",
-                "w": 540,
-                "h": 816,
-                "youtube": null,
-                "tiktok": null
-            },
-            "difficulty": "very_hard",
-            "target_min": 480,
-            "percent": 14,
             "status": "progress"
         },
         {
@@ -2720,6 +2789,53 @@
             "difficulty": null,
             "target_min": 300,
             "percent": 11,
+            "status": "progress"
+        },
+        {
+            "id": 37,
+            "slug": "m101",
+            "designation": "M 101",
+            "name": "Галактика Вертушка",
+            "type": "galaxy",
+            "constellation": "Велика Ведмедиця",
+            "nights": 1,
+            "integration_sec": 3360,
+            "first": "2026-11-30",
+            "last": "2026-11-30",
+            "text": {
+                "description_uk": "Галактика Вертушка у Великій Ведмедиці, велетенська спіраль, майже вдвічі більша за Чумацький Шлях, повернута до нас плазом. Її рукави розсипані яскравими областями зореутворення, кілька з яких мають власні номери в каталогах як окремі туманності. На небі вона займає площу з повний Місяць, але світло розмазане тонко, тому Вертушка одна з найскладніших цілей для міського неба.",
+                "description_en": "The Pinwheel Galaxy in Ursa Major, a giant spiral almost twice the size of the Milky Way, turned face-on towards us. Its arms are strewn with bright star-forming regions, several of which have their own catalogue numbers as separate nebulae. In the sky it covers an area the size of the full Moon, but the light is spread thin, which makes the Pinwheel one of the hardest targets for a city sky.",
+                "story_uk": null,
+                "story_en": null,
+                "distance_ly": 21000000,
+                "angular_size": "29′ × 27′",
+                "en_auto": false
+            },
+            "shooting": {
+                "sessions": 1,
+                "frames": 305,
+                "exposures": [
+                    60
+                ],
+                "filters": [
+                    "Без фільтра"
+                ],
+                "telescopes": [
+                    "DWARF Mini"
+                ],
+                "nights_by_month": {
+                    "2026-11": 1
+                },
+                "night_dates": [
+                    "2026-11-29"
+                ],
+                "longest_night_sec": 3360,
+                "longest_night": "2026-11-29"
+            },
+            "photo": null,
+            "difficulty": "very_hard",
+            "target_min": 600,
+            "percent": 5,
             "status": "progress"
         },
         {
@@ -3338,33 +3454,6 @@
             "status": "todo"
         },
         {
-            "id": 36,
-            "slug": "m51",
-            "designation": "M 51",
-            "name": "Галактика Вир",
-            "type": "galaxy",
-            "constellation": "Гончі Пси",
-            "nights": 0,
-            "integration_sec": 0,
-            "first": null,
-            "last": null,
-            "text": {
-                "description_uk": "Галактика Вир у Гончих Псах, перша галактика, у якої побачили спіральну структуру: лорд Росс замалював її рукави 1845 року у велетенський телескоп. Ми дивимось на неї плазом, і рукави розгорнуті як на схемі. На кінці одного з них повисла менша галактика NGC 5195, яка пролетіла крізь диск Виру кілька сотень мільйонів років тому і саме цим збурила його спіраль.",
-                "description_en": "The Whirlpool Galaxy in Canes Venatici, the first galaxy in which spiral structure was seen: Lord Rosse sketched its arms in 1845 with a giant telescope. We view it face-on, and the arms are laid out like a diagram. At the end of one arm hangs the smaller galaxy NGC 5195, which passed through the Whirlpool's disk a few hundred million years ago and in doing so stirred up its spiral.",
-                "story_uk": null,
-                "story_en": null,
-                "distance_ly": 23000000,
-                "angular_size": "11′ × 7′",
-                "en_auto": false
-            },
-            "shooting": null,
-            "photo": null,
-            "difficulty": "hard",
-            "target_min": 480,
-            "percent": 0,
-            "status": "todo"
-        },
-        {
             "id": 39,
             "slug": "m63",
             "designation": "M 63",
@@ -3417,33 +3506,6 @@
             "target_min": 600,
             "percent": 0,
             "status": "todo"
-        },
-        {
-            "id": 37,
-            "slug": "m101",
-            "designation": "M 101",
-            "name": "Галактика Вертушка",
-            "type": "galaxy",
-            "constellation": "Велика Ведмедиця",
-            "nights": 0,
-            "integration_sec": 0,
-            "first": null,
-            "last": null,
-            "text": {
-                "description_uk": "Галактика Вертушка у Великій Ведмедиці, велетенська спіраль, майже вдвічі більша за Чумацький Шлях, повернута до нас плазом. Її рукави розсипані яскравими областями зореутворення, кілька з яких мають власні номери в каталогах як окремі туманності. На небі вона займає площу з повний Місяць, але світло розмазане тонко, тому Вертушка одна з найскладніших цілей для міського неба.",
-                "description_en": "The Pinwheel Galaxy in Ursa Major, a giant spiral almost twice the size of the Milky Way, turned face-on towards us. Its arms are strewn with bright star-forming regions, several of which have their own catalogue numbers as separate nebulae. In the sky it covers an area the size of the full Moon, but the light is spread thin, which makes the Pinwheel one of the hardest targets for a city sky.",
-                "story_uk": null,
-                "story_en": null,
-                "distance_ly": 21000000,
-                "angular_size": "29′ × 27′",
-                "en_auto": false
-            },
-            "shooting": null,
-            "photo": null,
-            "difficulty": "very_hard",
-            "target_min": 600,
-            "percent": 0,
-            "status": "todo"
         }
     ],
     "solar": [
@@ -3454,10 +3516,10 @@
             "name": "Місяць",
             "type": "moon",
             "constellation": null,
-            "nights": 27,
+            "nights": 28,
             "integration_sec": 95,
             "first": "2026-08-23",
-            "last": "2026-11-26",
+            "last": "2026-11-28",
             "text": {
                 "description_uk": "Місяць, наш єдиний природний супутник і найзручніша ціль для балкона: яскравий, великий, доступний у будь-якому місті й у будь-якому засвіченні. Середня відстань до нього близько 384 тисяч кілометрів, світло долітає за секунду з невеликим. Найцікавіший він не в повню, а поблизу термінатора, лінії дня і ночі: там тіні довгі, і кратери, гори та борозни показують рельєф. Щоночі термінатор зсувається, тож той самий кратер двічі однаковим не буває.",
                 "description_en": "The Moon, our only natural satellite and the most convenient balcony target: bright, large, reachable from any city under any light pollution. Its average distance is about 384,000 kilometres; the light takes a little over a second to arrive. It is most interesting not at full phase but near the terminator, the line between day and night: there the shadows are long and craters, mountains and rilles reveal the relief. The terminator shifts every night, so the same crater never looks the same twice.",
@@ -3468,8 +3530,8 @@
                 "en_auto": false
             },
             "shooting": {
-                "sessions": 86,
-                "frames": 17232,
+                "sessions": 87,
+                "frames": 17332,
                 "exposures": [
                     0.002,
                     0.0025,
@@ -3496,7 +3558,7 @@
                     "2026-08": 6,
                     "2026-09": 7,
                     "2026-10": 10,
-                    "2026-11": 4
+                    "2026-11": 5
                 },
                 "night_dates": [
                     "2026-08-23",
@@ -3525,7 +3587,8 @@
                     "2026-11-16",
                     "2026-11-19",
                     "2026-11-22",
-                    "2026-11-26"
+                    "2026-11-26",
+                    "2026-11-28"
                 ],
                 "longest_night_sec": 16,
                 "longest_night": "2026-09-28"
@@ -3877,12 +3940,12 @@
     ],
     "messier": {
         "totals": {
-            "captured": 18,
-            "progress": 2,
-            "todo": 80,
+            "captured": 19,
+            "progress": 3,
+            "todo": 78,
             "unreachable": 10,
             "reachable": 100,
-            "left_hours": 136.5
+            "left_hours": 133.1
         },
         "objects": [
             {
@@ -3892,7 +3955,7 @@
                 "status": "captured",
                 "percent": 100,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": "m1"
             },
             {
@@ -3912,7 +3975,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": "m-3"
             },
             {
@@ -4012,7 +4075,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": "m13"
             },
             {
@@ -4212,7 +4275,7 @@
                 "status": "captured",
                 "percent": 100,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": "m33"
             },
             {
@@ -4222,7 +4285,7 @@
                 "status": "captured",
                 "percent": 100,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": "m34"
             },
             {
@@ -4232,7 +4295,7 @@
                 "status": "captured",
                 "percent": 100,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": "m35"
             },
             {
@@ -4242,7 +4305,7 @@
                 "status": "captured",
                 "percent": 100,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": "m36"
             },
             {
@@ -4252,7 +4315,7 @@
                 "status": "captured",
                 "percent": 100,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": "m37"
             },
             {
@@ -4262,7 +4325,7 @@
                 "status": "captured",
                 "percent": 100,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": "m38"
             },
             {
@@ -4282,7 +4345,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": null
             },
             {
@@ -4292,7 +4355,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": "m-41"
             },
             {
@@ -4302,7 +4365,7 @@
                 "status": "captured",
                 "percent": 100,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": "m42"
             },
             {
@@ -4312,7 +4375,7 @@
                 "status": "captured",
                 "percent": 100,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": "m42"
             },
             {
@@ -4322,7 +4385,7 @@
                 "status": "captured",
                 "percent": 100,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": "m44"
             },
             {
@@ -4332,7 +4395,7 @@
                 "status": "captured",
                 "percent": 100,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": "m45"
             },
             {
@@ -4342,7 +4405,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": "m-46"
             },
             {
@@ -4352,7 +4415,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": null
             },
             {
@@ -4362,7 +4425,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": "m-48"
             },
             {
@@ -4372,7 +4435,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": null
             },
             {
@@ -4382,17 +4445,17 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": "m-50"
             },
             {
                 "m": 51,
                 "name": "Whirlpool Galaxy",
                 "type": "galaxy",
-                "status": "todo",
-                "percent": 0,
+                "status": "captured",
+                "percent": 100,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": "m51"
             },
             {
@@ -4412,7 +4475,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": "m-53"
             },
             {
@@ -4462,7 +4525,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": null
             },
             {
@@ -4472,7 +4535,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": null
             },
             {
@@ -4482,7 +4545,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": null
             },
             {
@@ -4492,7 +4555,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": null
             },
             {
@@ -4512,7 +4575,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": "m63"
             },
             {
@@ -4522,7 +4585,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": null
             },
             {
@@ -4532,7 +4595,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": "m65"
             },
             {
@@ -4542,7 +4605,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": "m65"
             },
             {
@@ -4552,7 +4615,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": null
             },
             {
@@ -4622,7 +4685,7 @@
                 "status": "progress",
                 "percent": 30,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": "m-74"
             },
             {
@@ -4652,7 +4715,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": null
             },
             {
@@ -4662,7 +4725,7 @@
                 "status": "captured",
                 "percent": 100,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": "m78"
             },
             {
@@ -4672,7 +4735,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": "m-79"
             },
             {
@@ -4692,7 +4755,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": true,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": "m-81"
             },
             {
@@ -4702,7 +4765,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": true,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": null
             },
             {
@@ -4722,7 +4785,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": null
             },
             {
@@ -4732,7 +4795,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": null
             },
             {
@@ -4742,7 +4805,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": null
             },
             {
@@ -4752,7 +4815,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": null
             },
             {
@@ -4762,7 +4825,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": null
             },
             {
@@ -4772,7 +4835,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": null
             },
             {
@@ -4782,7 +4845,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": null
             },
             {
@@ -4792,7 +4855,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": null
             },
             {
@@ -4802,7 +4865,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": null
             },
             {
@@ -4812,7 +4875,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": null
             },
             {
@@ -4822,7 +4885,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": null
             },
             {
@@ -4832,7 +4895,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": "m-95"
             },
             {
@@ -4842,7 +4905,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": null
             },
             {
@@ -4852,7 +4915,7 @@
                 "status": "captured",
                 "percent": 100,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": "m-97"
             },
             {
@@ -4862,7 +4925,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": null
             },
             {
@@ -4872,7 +4935,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": null
             },
             {
@@ -4882,17 +4945,17 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": null
             },
             {
                 "m": 101,
                 "name": null,
                 "type": "galaxy",
-                "status": "todo",
-                "percent": 0,
+                "status": "progress",
+                "percent": 37,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": "m101"
             },
             {
@@ -4902,7 +4965,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": null
             },
             {
@@ -4912,7 +4975,7 @@
                 "status": "captured",
                 "percent": 100,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": "m103"
             },
             {
@@ -4922,7 +4985,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": null
             },
             {
@@ -4932,7 +4995,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": null
             },
             {
@@ -4942,7 +5005,7 @@
                 "status": "progress",
                 "percent": 100,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": "m106"
             },
             {
@@ -4962,7 +5025,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": null
             },
             {
@@ -4972,7 +5035,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-11-28",
+                "season_from": "2026-11-30",
                 "slug": "m-109"
             },
             {
@@ -11651,6 +11714,159 @@
                 "temp_min": -0.4,
                 "wind": 2.8,
                 "humidity": 74
+            }
+        },
+        {
+            "date": "2026-11-28",
+            "sessions": [
+                {
+                    "slug": "misiac",
+                    "designation": null,
+                    "name": "Місяць",
+                    "type": "moon",
+                    "solar": true,
+                    "day": false,
+                    "start": "23:09",
+                    "end": "23:13",
+                    "exposure": 0.003125,
+                    "filter": "Без фільтра",
+                    "taken": 100,
+                    "stacked": 100,
+                    "sec": 0,
+                    "mosaic": false,
+                    "photo": false
+                },
+                {
+                    "slug": "m51",
+                    "designation": "M 51",
+                    "name": "Галактика Вир",
+                    "type": "galaxy",
+                    "solar": false,
+                    "day": false,
+                    "start": "00:11",
+                    "end": "05:40",
+                    "exposure": 60,
+                    "filter": "Без фільтра",
+                    "taken": 295,
+                    "stacked": 287,
+                    "sec": 17220,
+                    "mosaic": false,
+                    "photo": true
+                }
+            ],
+            "moon": {
+                "illumination": 75,
+                "phase": "waning_gibbous",
+                "waxing": false
+            },
+            "weather": {
+                "verdict": "partly",
+                "cloud": 65,
+                "temp_min": -3.2,
+                "wind": 3.8,
+                "humidity": 71
+            }
+        },
+        {
+            "date": "2026-11-29",
+            "sessions": [
+                {
+                    "slug": "ngc-1491",
+                    "designation": "NGC 1491",
+                    "name": "Емісійна туманність NGC 1491",
+                    "type": "nebula",
+                    "solar": false,
+                    "day": false,
+                    "start": "19:51",
+                    "end": "20:20",
+                    "exposure": 120,
+                    "filter": "Без фільтра",
+                    "taken": 12,
+                    "stacked": 12,
+                    "sec": 1440,
+                    "mosaic": false,
+                    "photo": false
+                },
+                {
+                    "slug": "m78",
+                    "designation": "M 78",
+                    "name": "Відбивна туманність",
+                    "type": "nebula",
+                    "solar": false,
+                    "day": false,
+                    "start": "20:28",
+                    "end": "21:45",
+                    "exposure": 60,
+                    "filter": "Без фільтра",
+                    "taken": 68,
+                    "stacked": 67,
+                    "sec": 4020,
+                    "mosaic": false,
+                    "photo": false
+                },
+                {
+                    "slug": "ngc-1514",
+                    "designation": "NGC 1514",
+                    "name": "Планетарна туманність NGC 1514",
+                    "type": "nebula",
+                    "solar": false,
+                    "day": false,
+                    "start": "21:48",
+                    "end": "22:55",
+                    "exposure": 120,
+                    "filter": "Без фільтра",
+                    "taken": 30,
+                    "stacked": 1,
+                    "sec": 120,
+                    "mosaic": false,
+                    "photo": false
+                },
+                {
+                    "slug": "m78",
+                    "designation": "M 78",
+                    "name": "Відбивна туманність",
+                    "type": "nebula",
+                    "solar": false,
+                    "day": false,
+                    "start": "23:01",
+                    "end": "23:55",
+                    "exposure": 60,
+                    "filter": "Без фільтра",
+                    "taken": 49,
+                    "stacked": 1,
+                    "sec": 60,
+                    "mosaic": false,
+                    "photo": false
+                },
+                {
+                    "slug": "m101",
+                    "designation": "M 101",
+                    "name": "Галактика Вертушка",
+                    "type": "galaxy",
+                    "solar": false,
+                    "day": false,
+                    "start": "00:02",
+                    "end": "05:40",
+                    "exposure": 60,
+                    "filter": "Без фільтра",
+                    "taken": 305,
+                    "stacked": 56,
+                    "sec": 3360,
+                    "mosaic": false,
+                    "photo": false
+                }
+            ],
+            "moon": {
+                "illumination": 65,
+                "phase": "waning_gibbous",
+                "waxing": false
+            },
+            "weather": {
+                "verdict": "partly",
+                "cloud": 53,
+                "temp_min": -5,
+                "wind": 3.8,
+                "humidity": 68
             }
         }
     ],
