@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-01T12:10:34+02:00",
+    "generated_at": "2026-12-01T21:48:50+02:00",
     "links": {
         "telegram": "https://t.me/nebo_blyzhche",
         "astrobin": "https://app.astrobin.com/u/nebo_blyzhche",
@@ -152,8 +152,8 @@
                 "poster": "vid/ngc-2244.jpg",
                 "w": 540,
                 "h": 816,
-                "youtube": "https://www.youtube.com/shorts/fRfHe_9MlBg",
-                "tiktok": "https://www.tiktok.com/@nebo_blyzhche/video/7708077692893121813"
+                "youtube": "https://www.youtube.com/shorts/lW2Ovd21smo",
+                "tiktok": "https://www.tiktok.com/@nebo_blyzhche/video/7714024847776419093"
             },
             "difficulty": "normal",
             "target_min": 240,
@@ -11871,17 +11871,17 @@
         }
     ],
     "science_totals": {
-        "observations": 1342,
+        "observations": 1376,
         "objects": 92,
-        "curves": 26,
-        "nights": 24,
+        "curves": 27,
+        "nights": 25,
         "first": "2026-08-20",
-        "last": "2026-11-22",
+        "last": "2026-12-01",
         "obscodes": [
             "KTFA"
         ],
         "by_program": {
-            "aavso": 1342
+            "aavso": 1376
         },
         "by_kind": {
             "variable": 91,
