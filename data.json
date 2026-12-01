@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-01T21:48:50+02:00",
+    "generated_at": "2026-12-01T22:06:14+02:00",
     "links": {
         "telegram": "https://t.me/nebo_blyzhche",
         "astrobin": "https://app.astrobin.com/u/nebo_blyzhche",
@@ -11871,9 +11871,9 @@
         }
     ],
     "science_totals": {
-        "observations": 1376,
+        "observations": 1404,
         "objects": 92,
-        "curves": 27,
+        "curves": 28,
         "nights": 25,
         "first": "2026-08-20",
         "last": "2026-12-01",
@@ -11881,7 +11881,7 @@
             "KTFA"
         ],
         "by_program": {
-            "aavso": 1376
+            "aavso": 1404
         },
         "by_kind": {
             "variable": 91,
