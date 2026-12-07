@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-06T12:10:45+02:00",
+    "generated_at": "2026-12-07T12:10:24+02:00",
     "links": {
         "telegram": "https://t.me/nebo_blyzhche",
         "astrobin": "https://app.astrobin.com/u/nebo_blyzhche",
@@ -8,40 +8,96 @@
     },
     "totals": {
         "objects": 67,
-        "done": 5,
-        "progress": 40,
+        "done": 6,
+        "progress": 39,
         "todo": 22,
-        "nights": 80,
-        "deep_hours": 208,
+        "nights": 81,
+        "deep_hours": 213.7,
         "first_night": "2026-08-12",
         "photos": 50
     },
     "challenge": [
         {
-            "id": 78,
-            "slug": "ngc-2683",
-            "designation": "NGC 2683",
-            "name": "Галактика НЛО",
-            "type": "galaxy",
-            "constellation": "Рись",
-            "nights": 3,
-            "integration_sec": 24780,
-            "first": "2026-11-08",
-            "last": "2026-12-02",
+            "id": 87,
+            "slug": "ngc-2359",
+            "designation": "NGC 2359",
+            "name": "Емісійна туманність",
+            "type": "nebula",
+            "constellation": "Canis Major",
+            "nights": 6,
+            "integration_sec": 25170,
+            "first": "2026-10-23",
+            "last": "2026-12-07",
             "text": {
-                "description_uk": "NGC 2683 у сузір'ї Рись — спіральна галактика, яку ми бачимо майже точно з ребра, тому її прозвали «Галактикою НЛО»: світлий диск із темною смугою пилу посередині схожий на летючу тарілку. Відстань до неї близько 30 мільйонів світлових років. Пилова смуга закриває від нас яскраве ядро, тож світло, що до нас доходить, червоніє, проходячи крізь пил.",
-                "description_en": "NGC 2683 in Lynx is a spiral galaxy seen almost exactly edge-on, which earned it the nickname \"UFO Galaxy\": a bright disk with a dark dust lane across the middle looks like a flying saucer. It lies about 30 million light years away. The dust lane hides the bright core from us, and the light that reaches us is reddened as it passes through the dust.",
+                "description_uk": null,
+                "description_en": null,
                 "story_uk": null,
                 "story_en": null,
-                "distance_ly": 30000000,
-                "angular_size": "9′ × 2′",
+                "distance_ly": null,
+                "angular_size": null,
+                "en_auto": false
+            },
+            "shooting": {
+                "sessions": 6,
+                "frames": 739,
+                "exposures": [
+                    30,
+                    120
+                ],
+                "filters": [
+                    "Dual-band (Ha/OIII)",
+                    "Без фільтра"
+                ],
+                "telescopes": [
+                    "DWARF Mini"
+                ],
+                "nights_by_month": {
+                    "2026-10": 3,
+                    "2026-11": 2,
+                    "2026-12": 1
+                },
+                "night_dates": [
+                    "2026-10-22",
+                    "2026-10-25",
+                    "2026-10-26",
+                    "2026-11-07",
+                    "2026-11-10",
+                    "2026-12-06"
+                ],
+                "longest_night_sec": 5880,
+                "longest_night": "2026-12-06"
+            },
+            "photo": null,
+            "difficulty": null,
+            "target_min": 240,
+            "percent": 100,
+            "status": "done"
+        },
+        {
+            "id": 86,
+            "slug": "ic-2177",
+            "designation": "IC 2177",
+            "name": "Туманність Чайка",
+            "type": "nebula",
+            "constellation": "Єдиноріг",
+            "nights": 3,
+            "integration_sec": 16320,
+            "first": "2026-12-02",
+            "last": "2026-12-06",
+            "text": {
+                "description_uk": "IC 2177 на межі Єдинорога й Великого Пса — туманність Чайка: світний водень розкинувся двома «крилами» завдовжки в кілька градусів, а «голова» птаха — яскравіша область NGC 2327 з пилом і молодими зорями. Газ світиться червоним від ультрафіолету гарячих молодих зір. До неї близько 3,7 тисячі світлових років.",
+                "description_en": "IC 2177 on the border of Monoceros and Canis Major is the Seagull Nebula: glowing hydrogen spreads out in two \"wings\" several degrees long, and the bird's \"head\" is the brighter region NGC 2327 with dust and young stars. The gas glows red under ultraviolet light from hot young stars. It lies about 3,700 light years away.",
+                "story_uk": null,
+                "story_en": null,
+                "distance_ly": 3700,
+                "angular_size": "120′ × 40′",
                 "en_auto": false
             },
             "shooting": {
                 "sessions": 3,
-                "frames": 415,
+                "frames": 152,
                 "exposures": [
-                    60
+                    120
                 ],
                 "filters": [
                     "Без фільтра"
@@ -50,38 +106,19 @@
                     "DWARF Mini"
                 ],
                 "nights_by_month": {
-                    "2026-11": 1,
-                    "2026-12": 2
+                    "2026-12": 3
                 },
                 "night_dates": [
-                    "2026-11-07",
                     "2026-12-01",
-                    "2026-12-02"
+                    "2026-12-02",
+                    "2026-12-06"
                 ],
-                "longest_night_sec": 10680,
-                "longest_night": "2026-12-02"
+                "longest_night_sec": 8160,
+                "longest_night": "2026-12-01"
             },
-            "photo": {
-                "title": "NGC 2683 Галактика НЛО: зум ×2 v5, 3 ночі, 5 год 43 хв",
-                "img": "img/ngc-2683.jpg",
-                "thumb": "img/ngc-2683_t.jpg",
-                "webp": "img/ngc-2683.webp",
-                "thumb_webp": "img/ngc-2683_t.webp",
-                "w": 736,
-                "h": 552,
-                "date": "2026-12-02",
-                "astrobin": null
-            },
-            "flyby": {
-                "loop": "vid/ngc-2683.mp4",
-                "poster": "vid/ngc-2683.jpg",
-                "w": 540,
-                "h": 816,
-                "youtube": null,
-                "tiktok": null
-            },
+            "photo": null,
             "difficulty": "normal",
-            "target_min": 300,
+            "target_min": 240,
             "percent": 100,
             "status": "done"
         },
@@ -518,6 +555,74 @@
             "status": "progress"
         },
         {
+            "id": 78,
+            "slug": "ngc-2683",
+            "designation": "NGC 2683",
+            "name": "Галактика НЛО",
+            "type": "galaxy",
+            "constellation": "Рись",
+            "nights": 3,
+            "integration_sec": 24780,
+            "first": "2026-11-08",
+            "last": "2026-12-02",
+            "text": {
+                "description_uk": "NGC 2683 у сузір'ї Рись — спіральна галактика, яку ми бачимо майже точно з ребра, тому її прозвали «Галактикою НЛО»: світлий диск із темною смугою пилу посередині схожий на летючу тарілку. Відстань до неї близько 30 мільйонів світлових років. Пилова смуга закриває від нас яскраве ядро, тож світло, що до нас доходить, червоніє, проходячи крізь пил.",
+                "description_en": "NGC 2683 in Lynx is a spiral galaxy seen almost exactly edge-on, which earned it the nickname \"UFO Galaxy\": a bright disk with a dark dust lane across the middle looks like a flying saucer. It lies about 30 million light years away. The dust lane hides the bright core from us, and the light that reaches us is reddened as it passes through the dust.",
+                "story_uk": null,
+                "story_en": null,
+                "distance_ly": 30000000,
+                "angular_size": "9′ × 2′",
+                "en_auto": false
+            },
+            "shooting": {
+                "sessions": 3,
+                "frames": 415,
+                "exposures": [
+                    60
+                ],
+                "filters": [
+                    "Без фільтра"
+                ],
+                "telescopes": [
+                    "DWARF Mini"
+                ],
+                "nights_by_month": {
+                    "2026-11": 1,
+                    "2026-12": 2
+                },
+                "night_dates": [
+                    "2026-11-07",
+                    "2026-12-01",
+                    "2026-12-02"
+                ],
+                "longest_night_sec": 10680,
+                "longest_night": "2026-12-02"
+            },
+            "photo": {
+                "title": "NGC 2683 Галактика НЛО: зум ×2 v5, 3 ночі, 5 год 43 хв",
+                "img": "img/ngc-2683.jpg",
+                "thumb": "img/ngc-2683_t.jpg",
+                "webp": "img/ngc-2683.webp",
+                "thumb_webp": "img/ngc-2683_t.webp",
+                "w": 736,
+                "h": 552,
+                "date": "2026-12-02",
+                "astrobin": null
+            },
+            "flyby": {
+                "loop": "vid/ngc-2683.mp4",
+                "poster": "vid/ngc-2683.jpg",
+                "w": 540,
+                "h": 816,
+                "youtube": null,
+                "tiktok": null
+            },
+            "difficulty": "normal",
+            "target_min": 300,
+            "percent": 91,
+            "status": "progress"
+        },
+        {
             "id": 70,
             "slug": "m77",
             "designation": "M 77",
@@ -574,247 +679,7 @@
             },
             "difficulty": null,
             "target_min": 300,
-            "percent": 89,
-            "status": "progress"
-        },
-        {
-            "id": 86,
-            "slug": "ic-2177",
-            "designation": "IC 2177",
-            "name": "Туманність Чайка",
-            "type": "nebula",
-            "constellation": "Єдиноріг",
-            "nights": 2,
-            "integration_sec": 11640,
-            "first": "2026-12-02",
-            "last": "2026-12-03",
-            "text": {
-                "description_uk": "IC 2177 на межі Єдинорога й Великого Пса — туманність Чайка: світний водень розкинувся двома «крилами» завдовжки в кілька градусів, а «голова» птаха — яскравіша область NGC 2327 з пилом і молодими зорями. Газ світиться червоним від ультрафіолету гарячих молодих зір. До неї близько 3,7 тисячі світлових років.",
-                "description_en": "IC 2177 on the border of Monoceros and Canis Major is the Seagull Nebula: glowing hydrogen spreads out in two \"wings\" several degrees long, and the bird's \"head\" is the brighter region NGC 2327 with dust and young stars. The gas glows red under ultraviolet light from hot young stars. It lies about 3,700 light years away.",
-                "story_uk": null,
-                "story_en": null,
-                "distance_ly": 3700,
-                "angular_size": "120′ × 40′",
-                "en_auto": false
-            },
-            "shooting": {
-                "sessions": 2,
-                "frames": 108,
-                "exposures": [
-                    120
-                ],
-                "filters": [
-                    "Без фільтра"
-                ],
-                "telescopes": [
-                    "DWARF Mini"
-                ],
-                "nights_by_month": {
-                    "2026-12": 2
-                },
-                "night_dates": [
-                    "2026-12-01",
-                    "2026-12-02"
-                ],
-                "longest_night_sec": 8160,
-                "longest_night": "2026-12-01"
-            },
-            "photo": null,
-            "difficulty": "normal",
-            "target_min": 240,
-            "percent": 80,
-            "status": "progress"
-        },
-        {
-            "id": 38,
-            "slug": "m106",
-            "designation": "M 106",
-            "name": "Галактика",
-            "type": "galaxy",
-            "constellation": "Гончі Пси",
-            "nights": 4,
-            "integration_sec": 24390,
-            "first": "2026-10-20",
-            "last": "2026-12-03",
-            "text": {
-                "description_uk": "Спіральна галактика M106 у Гончих Псах з активним ядром: у центрі надмасивна чорна діра, яка поглинає речовину і викидає два потужні струмені. Вони розганяють газ і створюють дві додаткові «аномальні» рукави, видимі в радіо- й рентгенівському діапазоні. Саме за водяними мазерами в диску M106 відстань до неї виміряли з рекордною точністю, і вона стала однією з опорних точок шкали відстаней у Всесвіті.",
-                "description_en": "Spiral galaxy M106 in Canes Venatici with an active nucleus: at its centre a supermassive black hole swallows matter and fires two powerful jets. They push the gas and create two extra 'anomalous' arms seen in radio and X-rays. Water masers in the disk of M106 allowed its distance to be measured with record precision, making it one of the anchor points of the cosmic distance scale.",
-                "story_uk": null,
-                "story_en": null,
-                "distance_ly": 22000000,
-                "angular_size": "19′ × 7′",
-                "en_auto": false
-            },
-            "shooting": {
-                "sessions": 4,
-                "frames": 580,
-                "exposures": [
-                    30,
-                    60
-                ],
-                "filters": [
-                    "Без фільтра"
-                ],
-                "telescopes": [
-                    "DWARF Mini"
-                ],
-                "nights_by_month": {
-                    "2026-10": 1,
-                    "2026-11": 1,
-                    "2026-12": 2
-                },
-                "night_dates": [
-                    "2026-10-19",
-                    "2026-11-10",
-                    "2026-12-01",
-                    "2026-12-02"
-                ],
-                "longest_night_sec": 9750,
-                "longest_night": "2026-10-19"
-            },
-            "photo": {
-                "title": "M 106: широке поле з NGC 4217 і NGC 4248 (v5)",
-                "img": "img/m106.jpg",
-                "thumb": "img/m106_t.jpg",
-                "webp": "img/m106.webp",
-                "thumb_webp": "img/m106_t.webp",
-                "w": 1800,
-                "h": 1000,
-                "date": "2026-12-03",
-                "astrobin": "https://app.astrobin.com/i/6e9aol"
-            },
-            "flyby": {
-                "loop": "vid/m106.mp4",
-                "poster": "vid/m106.jpg",
-                "w": 540,
-                "h": 816,
-                "youtube": null,
-                "tiktok": null
-            },
-            "difficulty": "hard",
-            "target_min": 480,
-            "percent": 77,
-            "status": "progress"
-        },
-        {
-            "id": 12,
-            "slug": "m103",
-            "designation": "M 103",
-            "name": "Розсіяне скупчення",
-            "type": "cluster",
-            "constellation": "Кассіопея",
-            "nights": 3,
-            "integration_sec": 7890,
-            "first": "2026-09-01",
-            "last": "2026-09-03",
-            "text": {
-                "description_uk": "M103 у Кассіопеї, невелике розсіяне скупчення, останній об'єкт, який Мессьє сам додав до свого каталогу. Воно молоде, близько двадцяти п'яти мільйонів років, і має форму витягнутого трикутника з яскравою подвійною зорею на вершині. Один із його членів, червоний гігант, помітно відрізняється кольором від блакитних сусідів.",
-                "description_en": "M103 in Cassiopeia, a small open cluster and the last object Messier himself added to his catalogue. It is young, about twenty-five million years old, shaped like an elongated triangle with a bright double star at the apex. One of its members, a red giant, stands out in colour from its blue neighbours.",
-                "story_uk": "Три короткі сесії по тридцять секунд без фільтра. Скупчення мале, і в полі DWARF Mini займає лише центр кадру, тож тут важливіше різке повітря, ніж довга витримка. Трикутник з подвійною зорею на вершині й помаранчевий гігант вийшли одразу, об'єкт закрито.",
-                "story_en": "Three short sessions of thirty-second frames without a filter. The cluster is small and takes up only the centre of the DWARF Mini field, so steady air matters more here than long exposure. The triangle with the double star at its apex and the orange giant came out right away; the object is closed.",
-                "distance_ly": 10000,
-                "angular_size": "≈ 6′",
-                "en_auto": false
-            },
-            "shooting": {
-                "sessions": 3,
-                "frames": 271,
-                "exposures": [
-                    30
-                ],
-                "filters": [
-                    "Без фільтра"
-                ],
-                "telescopes": [
-                    "DWARF Mini"
-                ],
-                "nights_by_month": {
-                    "2026-08": 1,
-                    "2026-09": 2
-                },
-                "night_dates": [
-                    "2026-08-31",
-                    "2026-09-01",
-                    "2026-09-02"
-                ],
-                "longest_night_sec": 3840,
-                "longest_night": "2026-09-01"
-            },
-            "photo": {
-                "title": "M103 у густому полі Кассіопеї",
-                "img": "img/m103.jpg",
-                "thumb": "img/m103_t.jpg",
-                "webp": "img/m103.webp",
-                "thumb_webp": "img/m103_t.webp",
-                "w": 1430,
-                "h": 970,
-                "date": "2026-09-03",
-                "astrobin": null
-            },
-            "flyby": {
-                "loop": "vid/m103.mp4",
-                "poster": "vid/m103.jpg",
-                "w": 540,
-                "h": 816,
-                "youtube": "https://www.youtube.com/shorts/hW5OLMNN33Y",
-                "tiktok": "https://www.tiktok.com/@nebo_blyzhche/video/7695729548712873268"
-            },
-            "difficulty": "easy",
-            "target_min": 60,
-            "percent": 74,
-            "status": "progress"
-        },
-        {
-            "id": 87,
-            "slug": "ngc-2359",
-            "designation": "NGC 2359",
-            "name": "Емісійна туманність",
-            "type": "nebula",
-            "constellation": "Canis Major",
-            "nights": 5,
-            "integration_sec": 19290,
-            "first": "2026-10-23",
-            "last": "2026-11-11",
-            "text": {
-                "description_uk": null,
-                "description_en": null,
-                "story_uk": null,
-                "story_en": null,
-                "distance_ly": null,
-                "angular_size": null,
-                "en_auto": false
-            },
-            "shooting": {
-                "sessions": 5,
-                "frames": 667,
-                "exposures": [
-                    30,
-                    120
-                ],
-                "filters": [
-                    "Dual-band (Ha/OIII)"
-                ],
-                "telescopes": [
-                    "DWARF Mini"
-                ],
-                "nights_by_month": {
-                    "2026-10": 3,
-                    "2026-11": 2
-                },
-                "night_dates": [
-                    "2026-10-22",
-                    "2026-10-25",
-                    "2026-10-26",
-                    "2026-11-07",
-                    "2026-11-10"
-                ],
-                "longest_night_sec": 5370,
-                "longest_night": "2026-10-26"
-            },
-            "photo": null,
-            "difficulty": null,
-            "target_min": 240,
-            "percent": 70,
+            "percent": 83,
             "status": "progress"
         },
         {
@@ -890,6 +755,128 @@
             "status": "progress"
         },
         {
+            "id": 38,
+            "slug": "m106",
+            "designation": "M 106",
+            "name": "Галактика",
+            "type": "galaxy",
+            "constellation": "Гончі Пси",
+            "nights": 4,
+            "integration_sec": 24390,
+            "first": "2026-10-20",
+            "last": "2026-12-03",
+            "text": {
+                "description_uk": "Спіральна галактика M106 у Гончих Псах з активним ядром: у центрі надмасивна чорна діра, яка поглинає речовину і викидає два потужні струмені. Вони розганяють газ і створюють дві додаткові «аномальні» рукави, видимі в радіо- й рентгенівському діапазоні. Саме за водяними мазерами в диску M106 відстань до неї виміряли з рекордною точністю, і вона стала однією з опорних точок шкали відстаней у Всесвіті.",
+                "description_en": "Spiral galaxy M106 in Canes Venatici with an active nucleus: at its centre a supermassive black hole swallows matter and fires two powerful jets. They push the gas and create two extra 'anomalous' arms seen in radio and X-rays. Water masers in the disk of M106 allowed its distance to be measured with record precision, making it one of the anchor points of the cosmic distance scale.",
+                "story_uk": null,
+                "story_en": null,
+                "distance_ly": 22000000,
+                "angular_size": "19′ × 7′",
+                "en_auto": false
+            },
+            "shooting": {
+                "sessions": 4,
+                "frames": 580,
+                "exposures": [
+                    30,
+                    60
+                ],
+                "filters": [
+                    "Без фільтра"
+                ],
+                "telescopes": [
+                    "DWARF Mini"
+                ],
+                "nights_by_month": {
+                    "2026-10": 1,
+                    "2026-11": 1,
+                    "2026-12": 2
+                },
+                "night_dates": [
+                    "2026-10-19",
+                    "2026-11-10",
+                    "2026-12-01",
+                    "2026-12-02"
+                ],
+                "longest_night_sec": 9750,
+                "longest_night": "2026-10-19"
+            },
+            "photo": {
+                "title": "M 106: широке поле з NGC 4217 і NGC 4248 (v5)",
+                "img": "img/m106.jpg",
+                "thumb": "img/m106_t.jpg",
+                "webp": "img/m106.webp",
+                "thumb_webp": "img/m106_t.webp",
+                "w": 1800,
+                "h": 1000,
+                "date": "2026-12-03",
+                "astrobin": "https://app.astrobin.com/i/6e9aol"
+            },
+            "flyby": {
+                "loop": "vid/m106.mp4",
+                "poster": "vid/m106.jpg",
+                "w": 540,
+                "h": 816,
+                "youtube": null,
+                "tiktok": null
+            },
+            "difficulty": "hard",
+            "target_min": 480,
+            "percent": 64,
+            "status": "progress"
+        },
+        {
+            "id": 37,
+            "slug": "m101",
+            "designation": "M 101",
+            "name": "Галактика Вертушка",
+            "type": "galaxy",
+            "constellation": "Велика Ведмедиця",
+            "nights": 4,
+            "integration_sec": 27180,
+            "first": "2026-11-30",
+            "last": "2026-12-07",
+            "text": {
+                "description_uk": "Галактика Вертушка у Великій Ведмедиці, велетенська спіраль, майже вдвічі більша за Чумацький Шлях, повернута до нас плазом. Її рукави розсипані яскравими областями зореутворення, кілька з яких мають власні номери в каталогах як окремі туманності. На небі вона займає площу з повний Місяць, але світло розмазане тонко, тому Вертушка одна з найскладніших цілей для міського неба.",
+                "description_en": "The Pinwheel Galaxy in Ursa Major, a giant spiral almost twice the size of the Milky Way, turned face-on towards us. Its arms are strewn with bright star-forming regions, several of which have their own catalogue numbers as separate nebulae. In the sky it covers an area the size of the full Moon, but the light is spread thin, which makes the Pinwheel one of the hardest targets for a city sky.",
+                "story_uk": null,
+                "story_en": null,
+                "distance_ly": 21000000,
+                "angular_size": "29′ × 27′",
+                "en_auto": false
+            },
+            "shooting": {
+                "sessions": 4,
+                "frames": 885,
+                "exposures": [
+                    60
+                ],
+                "filters": [
+                    "Без фільтра"
+                ],
+                "telescopes": [
+                    "DWARF Mini"
+                ],
+                "nights_by_month": {
+                    "2026-11": 1,
+                    "2026-12": 3
+                },
+                "night_dates": [
+                    "2026-11-29",
+                    "2026-12-02",
+                    "2026-12-05",
+                    "2026-12-06"
+                ],
+                "longest_night_sec": 10200,
+                "longest_night": "2026-12-06"
+            },
+            "photo": null,
+            "difficulty": "very_hard",
+            "target_min": 600,
+            "percent": 62,
+            "status": "progress"
+        },
+        {
             "id": 10,
             "slug": "m33",
             "designation": "M 33",
@@ -959,7 +946,75 @@
             },
             "difficulty": "hard",
             "target_min": 480,
-            "percent": 67,
+            "percent": 56,
+            "status": "progress"
+        },
+        {
+            "id": 12,
+            "slug": "m103",
+            "designation": "M 103",
+            "name": "Розсіяне скупчення",
+            "type": "cluster",
+            "constellation": "Кассіопея",
+            "nights": 3,
+            "integration_sec": 7890,
+            "first": "2026-09-01",
+            "last": "2026-09-03",
+            "text": {
+                "description_uk": "M103 у Кассіопеї, невелике розсіяне скупчення, останній об'єкт, який Мессьє сам додав до свого каталогу. Воно молоде, близько двадцяти п'яти мільйонів років, і має форму витягнутого трикутника з яскравою подвійною зорею на вершині. Один із його членів, червоний гігант, помітно відрізняється кольором від блакитних сусідів.",
+                "description_en": "M103 in Cassiopeia, a small open cluster and the last object Messier himself added to his catalogue. It is young, about twenty-five million years old, shaped like an elongated triangle with a bright double star at the apex. One of its members, a red giant, stands out in colour from its blue neighbours.",
+                "story_uk": "Три короткі сесії по тридцять секунд без фільтра. Скупчення мале, і в полі DWARF Mini займає лише центр кадру, тож тут важливіше різке повітря, ніж довга витримка. Трикутник з подвійною зорею на вершині й помаранчевий гігант вийшли одразу, об'єкт закрито.",
+                "story_en": "Three short sessions of thirty-second frames without a filter. The cluster is small and takes up only the centre of the DWARF Mini field, so steady air matters more here than long exposure. The triangle with the double star at its apex and the orange giant came out right away; the object is closed.",
+                "distance_ly": 10000,
+                "angular_size": "≈ 6′",
+                "en_auto": false
+            },
+            "shooting": {
+                "sessions": 3,
+                "frames": 271,
+                "exposures": [
+                    30
+                ],
+                "filters": [
+                    "Без фільтра"
+                ],
+                "telescopes": [
+                    "DWARF Mini"
+                ],
+                "nights_by_month": {
+                    "2026-08": 1,
+                    "2026-09": 2
+                },
+                "night_dates": [
+                    "2026-08-31",
+                    "2026-09-01",
+                    "2026-09-02"
+                ],
+                "longest_night_sec": 3840,
+                "longest_night": "2026-09-01"
+            },
+            "photo": {
+                "title": "M103 у густому полі Кассіопеї",
+                "img": "img/m103.jpg",
+                "thumb": "img/m103_t.jpg",
+                "webp": "img/m103.webp",
+                "thumb_webp": "img/m103_t.webp",
+                "w": 1430,
+                "h": 970,
+                "date": "2026-09-03",
+                "astrobin": null
+            },
+            "flyby": {
+                "loop": "vid/m103.mp4",
+                "poster": "vid/m103.jpg",
+                "w": 540,
+                "h": 816,
+                "youtube": "https://www.youtube.com/shorts/hW5OLMNN33Y",
+                "tiktok": "https://www.tiktok.com/@nebo_blyzhche/video/7695729548712873268"
+            },
+            "difficulty": "easy",
+            "target_min": 60,
+            "percent": 54,
             "status": "progress"
         },
         {
@@ -1029,7 +1084,7 @@
             },
             "difficulty": "easy",
             "target_min": 60,
-            "percent": 62,
+            "percent": 45,
             "status": "progress"
         },
         {
@@ -1095,75 +1150,7 @@
             },
             "difficulty": "easy",
             "target_min": 60,
-            "percent": 58,
-            "status": "progress"
-        },
-        {
-            "id": 13,
-            "slug": "ngc-869",
-            "designation": "NGC 869",
-            "name": "Подвійне скупчення Персея (h Persei)",
-            "type": "cluster",
-            "constellation": "Персей",
-            "nights": 3,
-            "integration_sec": 5310,
-            "first": "2026-09-01",
-            "last": "2026-09-03",
-            "text": {
-                "description_uk": "Подвійне скупчення Персея, h і χ Персея, два молодих розсіяних скупчення, які видно оком як туманну пляму між Персеєм і Кассіопеєю. Обидва народились з однієї хмари лише кілька мільйонів років тому, лежать майже на одній відстані й зараз рухаються разом. У кожному сотні гарячих блакитних зір і кілька червоних надгігантів, помітних кольором навіть на міському небі.",
-                "description_en": "The Double Cluster in Perseus, h and χ Persei, two young open clusters visible to the eye as a hazy patch between Perseus and Cassiopeia. Both were born from the same cloud only a few million years ago, lie at almost the same distance and move together. Each holds hundreds of hot blue stars and a few red supergiants whose colour stands out even in a city sky.",
-                "story_uk": "Обидва скупчення влазять у поле DWARF Mini одразу, тому це був швидкий і вдячний об'єкт: три ночі по тридцять секунд без фільтра. Мета для яскравих скупчень невелика, і її закрито за один захід. Червоні надгіганти серед блакитних зір проявились одразу, без підсилення кольору.",
-                "story_en": "Both clusters fit into the DWARF Mini field at once, so this was a quick and rewarding object: three nights of thirty-second frames without a filter. The goal for bright clusters is modest and was reached in one go. The red supergiants among the blue stars showed up right away, with no colour boost.",
-                "distance_ly": 7500,
-                "angular_size": "2 × 30′",
-                "en_auto": false
-            },
-            "shooting": {
-                "sessions": 3,
-                "frames": 177,
-                "exposures": [
-                    30
-                ],
-                "filters": [
-                    "Без фільтра"
-                ],
-                "telescopes": [
-                    "DWARF Mini"
-                ],
-                "nights_by_month": {
-                    "2026-08": 1,
-                    "2026-09": 2
-                },
-                "night_dates": [
-                    "2026-08-31",
-                    "2026-09-01",
-                    "2026-09-02"
-                ],
-                "longest_night_sec": 2310,
-                "longest_night": "2026-08-31"
-            },
-            "photo": {
-                "title": "Подвійне скупчення Персея у повному полі",
-                "img": "img/ngc-869.jpg",
-                "thumb": "img/ngc-869_t.jpg",
-                "webp": "img/ngc-869.webp",
-                "thumb_webp": "img/ngc-869_t.webp",
-                "w": 1800,
-                "h": 969,
-                "date": "2026-09-03",
-                "astrobin": null
-            },
-            "flyby": {
-                "loop": "vid/ngc-869.mp4",
-                "poster": "vid/ngc-869.jpg",
-                "w": 540,
-                "h": 816,
-                "youtube": null,
-                "tiktok": null
-            },
-            "difficulty": "easy",
-            "target_min": 60,
-            "percent": 47,
+            "percent": 42,
             "status": "progress"
         },
         {
@@ -1234,136 +1221,6 @@
             "status": "progress"
         },
         {
-            "id": 36,
-            "slug": "m51",
-            "designation": "M 51",
-            "name": "Галактика Вир",
-            "type": "galaxy",
-            "constellation": "Гончі Пси",
-            "nights": 1,
-            "integration_sec": 17220,
-            "first": "2026-11-29",
-            "last": "2026-11-29",
-            "text": {
-                "description_uk": "Галактика Вир у Гончих Псах, перша галактика, у якої побачили спіральну структуру: лорд Росс замалював її рукави 1845 року у велетенський телескоп. Ми дивимось на неї плазом, і рукави розгорнуті як на схемі. На кінці одного з них повисла менша галактика NGC 5195, яка пролетіла крізь диск Виру кілька сотень мільйонів років тому і саме цим збурила його спіраль.",
-                "description_en": "The Whirlpool Galaxy in Canes Venatici, the first galaxy in which spiral structure was seen: Lord Rosse sketched its arms in 1845 with a giant telescope. We view it face-on, and the arms are laid out like a diagram. At the end of one arm hangs the smaller galaxy NGC 5195, which passed through the Whirlpool's disk a few hundred million years ago and in doing so stirred up its spiral.",
-                "story_uk": null,
-                "story_en": null,
-                "distance_ly": 23000000,
-                "angular_size": "11′ × 7′",
-                "en_auto": false
-            },
-            "shooting": {
-                "sessions": 1,
-                "frames": 295,
-                "exposures": [
-                    60
-                ],
-                "filters": [
-                    "Без фільтра"
-                ],
-                "telescopes": [
-                    "DWARF Mini"
-                ],
-                "nights_by_month": {
-                    "2026-11": 1
-                },
-                "night_dates": [
-                    "2026-11-28"
-                ],
-                "longest_night_sec": 17220,
-                "longest_night": "2026-11-28"
-            },
-            "photo": {
-                "title": "M 51 — Галактика Вир, кроп 900 (v2)",
-                "img": "img/m51.jpg",
-                "thumb": "img/m51_t.jpg",
-                "webp": "img/m51.webp",
-                "thumb_webp": "img/m51_t.webp",
-                "w": 900,
-                "h": 600,
-                "date": "2026-11-29",
-                "astrobin": null
-            },
-            "flyby": {
-                "loop": "vid/m51.mp4",
-                "poster": "vid/m51.jpg",
-                "w": 540,
-                "h": 816,
-                "youtube": null,
-                "tiktok": null
-            },
-            "difficulty": "hard",
-            "target_min": 480,
-            "percent": 42,
-            "status": "progress"
-        },
-        {
-            "id": 8,
-            "slug": "m34",
-            "designation": "M 34",
-            "name": "Розсіяне скупчення",
-            "type": "cluster",
-            "constellation": "Персей",
-            "nights": 1,
-            "integration_sec": 2220,
-            "first": "2026-08-24",
-            "last": "2026-08-24",
-            "text": {
-                "description_uk": "Розсіяне скупчення M34 в Персеї, приблизно сотня зір віком близько двохсот мільйонів років, розкиданих на площі з повний Місяць. У бінокль воно видно як туманну плямку, у телескоп розпадається на окремі яскраві зорі. Скупчення лежить на півдорозі між Альголем і Альмахом, тож знайти його легко, а для міського балкона це вдячна ціль: яскраві зорі не бояться засвічення.",
-                "description_en": "Open cluster M34 in Perseus, roughly a hundred stars about two hundred million years old, scattered over an area the size of the full Moon. In binoculars it is a hazy patch; a telescope resolves it into individual bright stars. The cluster lies halfway between Algol and Almach, so it is easy to find, and for a city balcony it is a rewarding target: bright stars do not mind light pollution.",
-                "story_uk": "Одна ніч по тридцять секунд без фільтра, і скупчення закрито: яскравим зорям на міському небі не потрібні години. Складність була лише в тому, щоб не пересвітити найяскравіші зорі й не загубити дрібні, тому витримка коротка, а кадрів багато. Це типовий «швидкий» об'єкт челенджу між довгими серіями туманностей.",
-                "story_en": "One night of thirty-second frames without a filter, and the cluster is closed: bright stars in a city sky do not need hours. The only difficulty was not clipping the brightest stars while keeping the faint ones, hence the short exposure and many frames. It is a typical 'quick' challenge object between long nebula series.",
-                "distance_ly": 1500,
-                "angular_size": "≈ 35′",
-                "en_auto": false
-            },
-            "shooting": {
-                "sessions": 1,
-                "frames": 74,
-                "exposures": [
-                    30
-                ],
-                "filters": [
-                    "Без фільтра"
-                ],
-                "telescopes": [
-                    "DWARF Mini"
-                ],
-                "nights_by_month": {
-                    "2026-08": 1
-                },
-                "night_dates": [
-                    "2026-08-23"
-                ],
-                "longest_night_sec": 2220,
-                "longest_night": "2026-08-23"
-            },
-            "photo": {
-                "title": "Розсіяне скупчення M34",
-                "img": "img/m34.jpg",
-                "thumb": "img/m34_t.jpg",
-                "webp": "img/m34.webp",
-                "thumb_webp": "img/m34_t.webp",
-                "w": 1200,
-                "h": 900,
-                "date": "2026-08-24",
-                "astrobin": null
-            },
-            "flyby": {
-                "loop": "vid/m34.mp4",
-                "poster": "vid/m34.jpg",
-                "w": 540,
-                "h": 816,
-                "youtube": null,
-                "tiktok": null
-            },
-            "difficulty": "easy",
-            "target_min": 60,
-            "percent": 41,
-            "status": "progress"
-        },
-        {
             "id": 49,
             "slug": "ic-410",
             "designation": "IC 410",
@@ -1429,56 +1286,6 @@
             },
             "difficulty": "normal",
             "target_min": 240,
-            "percent": 41,
-            "status": "progress"
-        },
-        {
-            "id": 37,
-            "slug": "m101",
-            "designation": "M 101",
-            "name": "Галактика Вертушка",
-            "type": "galaxy",
-            "constellation": "Велика Ведмедиця",
-            "nights": 3,
-            "integration_sec": 16980,
-            "first": "2026-11-30",
-            "last": "2026-12-06",
-            "text": {
-                "description_uk": "Галактика Вертушка у Великій Ведмедиці, велетенська спіраль, майже вдвічі більша за Чумацький Шлях, повернута до нас плазом. Її рукави розсипані яскравими областями зореутворення, кілька з яких мають власні номери в каталогах як окремі туманності. На небі вона займає площу з повний Місяць, але світло розмазане тонко, тому Вертушка одна з найскладніших цілей для міського неба.",
-                "description_en": "The Pinwheel Galaxy in Ursa Major, a giant spiral almost twice the size of the Milky Way, turned face-on towards us. Its arms are strewn with bright star-forming regions, several of which have their own catalogue numbers as separate nebulae. In the sky it covers an area the size of the full Moon, but the light is spread thin, which makes the Pinwheel one of the hardest targets for a city sky.",
-                "story_uk": null,
-                "story_en": null,
-                "distance_ly": 21000000,
-                "angular_size": "29′ × 27′",
-                "en_auto": false
-            },
-            "shooting": {
-                "sessions": 3,
-                "frames": 710,
-                "exposures": [
-                    60
-                ],
-                "filters": [
-                    "Без фільтра"
-                ],
-                "telescopes": [
-                    "DWARF Mini"
-                ],
-                "nights_by_month": {
-                    "2026-11": 1,
-                    "2026-12": 2
-                },
-                "night_dates": [
-                    "2026-11-29",
-                    "2026-12-02",
-                    "2026-12-05"
-                ],
-                "longest_night_sec": 8820,
-                "longest_night": "2026-12-05"
-            },
-            "photo": null,
-            "difficulty": "very_hard",
-            "target_min": 600,
             "percent": 41,
             "status": "progress"
         },
@@ -1623,28 +1430,28 @@
             "status": "progress"
         },
         {
-            "id": 24,
-            "slug": "m37",
-            "designation": "M 37",
-            "name": "Розсіяне скупчення",
+            "id": 13,
+            "slug": "ngc-869",
+            "designation": "NGC 869",
+            "name": "Подвійне скупчення Персея (h Persei)",
             "type": "cluster",
-            "constellation": "Візничий",
-            "nights": 1,
-            "integration_sec": 3480,
-            "first": "2026-09-29",
-            "last": "2026-09-29",
+            "constellation": "Персей",
+            "nights": 3,
+            "integration_sec": 5310,
+            "first": "2026-09-01",
+            "last": "2026-09-03",
             "text": {
-                "description_uk": "M37, найбагатше з трьох розсіяних скупчень Візничого: понад п'ятсот зір на площі з півмісяця, вік близько трьохсот мільйонів років. У центрі помітна помаранчева зоря, червоний гігант, а навколо рівне розсипане поле дрібних зір, через яке скупчення часто порівнюють з жменею пилу. У телескоп воно одне з найгарніших скупчень зимового неба.",
-                "description_en": "M37, the richest of the three open clusters in Auriga: more than five hundred stars over an area half the Moon across, about three hundred million years old. An orange star, a red giant, marks the centre, surrounded by an even field of fine stars that gets the cluster compared to a handful of dust. In a telescope it is one of the prettiest clusters of the winter sky.",
-                "story_uk": "Одна ніч по тридцять секунд без фільтра. Серед трьох скупчень Візничого це найщільніше, і саме тут апарат показує межу роздільності: дрібні зорі в центрі починають зливатись. Помаранчевий гігант у середині видно виразно. Мету закрито, а повертатись варто лише в ніч з дуже спокійним повітрям.",
-                "story_en": "One night of thirty-second frames without a filter. Of the three Auriga clusters this is the densest, and here the device shows its resolution limit: the fine stars in the centre start to merge. The orange giant in the middle stands out clearly. The goal is reached; a return is only worth it on a night of very steady air.",
-                "distance_ly": 4500,
-                "angular_size": "≈ 24′",
+                "description_uk": "Подвійне скупчення Персея, h і χ Персея, два молодих розсіяних скупчення, які видно оком як туманну пляму між Персеєм і Кассіопеєю. Обидва народились з однієї хмари лише кілька мільйонів років тому, лежать майже на одній відстані й зараз рухаються разом. У кожному сотні гарячих блакитних зір і кілька червоних надгігантів, помітних кольором навіть на міському небі.",
+                "description_en": "The Double Cluster in Perseus, h and χ Persei, two young open clusters visible to the eye as a hazy patch between Perseus and Cassiopeia. Both were born from the same cloud only a few million years ago, lie at almost the same distance and move together. Each holds hundreds of hot blue stars and a few red supergiants whose colour stands out even in a city sky.",
+                "story_uk": "Обидва скупчення влазять у поле DWARF Mini одразу, тому це був швидкий і вдячний об'єкт: три ночі по тридцять секунд без фільтра. Мета для яскравих скупчень невелика, і її закрито за один захід. Червоні надгіганти серед блакитних зір проявились одразу, без підсилення кольору.",
+                "story_en": "Both clusters fit into the DWARF Mini field at once, so this was a quick and rewarding object: three nights of thirty-second frames without a filter. The goal for bright clusters is modest and was reached in one go. The red supergiants among the blue stars showed up right away, with no colour boost.",
+                "distance_ly": 7500,
+                "angular_size": "2 × 30′",
                 "en_auto": false
             },
             "shooting": {
-                "sessions": 1,
-                "frames": 118,
+                "sessions": 3,
+                "frames": 177,
                 "exposures": [
                     30
                 ],
@@ -1655,93 +1462,31 @@
                     "DWARF Mini"
                 ],
                 "nights_by_month": {
-                    "2026-09": 1
+                    "2026-08": 1,
+                    "2026-09": 2
                 },
                 "night_dates": [
-                    "2026-09-28"
+                    "2026-08-31",
+                    "2026-09-01",
+                    "2026-09-02"
                 ],
-                "longest_night_sec": 3480,
-                "longest_night": "2026-09-28"
+                "longest_night_sec": 2310,
+                "longest_night": "2026-08-31"
             },
             "photo": {
-                "title": "M37 — 58 хв, v3 (м'якші світла)",
-                "img": "img/m37.jpg",
-                "thumb": "img/m37_t.jpg",
-                "webp": "img/m37.webp",
-                "thumb_webp": "img/m37_t.webp",
+                "title": "Подвійне скупчення Персея у повному полі",
+                "img": "img/ngc-869.jpg",
+                "thumb": "img/ngc-869_t.jpg",
+                "webp": "img/ngc-869.webp",
+                "thumb_webp": "img/ngc-869_t.webp",
                 "w": 1800,
-                "h": 999,
-                "date": "2026-09-29",
-                "astrobin": "https://app.astrobin.com/i/0nwh9k"
+                "h": 969,
+                "date": "2026-09-03",
+                "astrobin": null
             },
             "flyby": {
-                "loop": "vid/m37.mp4",
-                "poster": "vid/m37.jpg",
-                "w": 540,
-                "h": 816,
-                "youtube": null,
-                "tiktok": null
-            },
-            "difficulty": "easy",
-            "target_min": 60,
-            "percent": 35,
-            "status": "progress"
-        },
-        {
-            "id": 25,
-            "slug": "m38",
-            "designation": "M 38",
-            "name": "Розсіяне скупчення",
-            "type": "cluster",
-            "constellation": "Візничий",
-            "nights": 1,
-            "integration_sec": 4260,
-            "first": "2026-09-29",
-            "last": "2026-09-29",
-            "text": {
-                "description_uk": "Розсіяне скупчення M38 у Візничому, середнє за віком з трьох скупчень сузір'я: близько двохсот двадцяти мільйонів років. Його найяскравіші зорі складаються в хрестоподібний або, як часто пишуть, у схожий на грецьку літеру π візерунок. Поруч, у тому самому полі, видно менше й тьмяніше скупчення NGC 1907, яке лише випадково опинилось на промені зору.",
-                "description_en": "Open cluster M38 in Auriga, the middle one in age of the constellation's three clusters: about two hundred and twenty million years old. Its brightest stars form a cross-shaped, or as often written, a Greek-letter-π pattern. In the same field sits the smaller and fainter cluster NGC 1907, which only happens to lie along the same line of sight.",
-                "story_uk": "Одна ніч по тридцять секунд без фільтра. Хрестоподібний візерунок яскравих зір видно одразу, а сусіднє NGC 1907 на міському небі ледь вгадується як згусток дрібних зір у кутку поля. Мету для яскравих скупчень закрито за одну сесію.",
-                "story_en": "One night of thirty-second frames without a filter. The cross-shaped pattern of bright stars is visible at once, while the neighbouring NGC 1907 in a city sky is barely a knot of faint stars in the corner of the field. The goal for bright clusters was closed in one session.",
-                "distance_ly": 4200,
-                "angular_size": "≈ 21′",
-                "en_auto": false
-            },
-            "shooting": {
-                "sessions": 1,
-                "frames": 143,
-                "exposures": [
-                    30
-                ],
-                "filters": [
-                    "Без фільтра"
-                ],
-                "telescopes": [
-                    "DWARF Mini"
-                ],
-                "nights_by_month": {
-                    "2026-09": 1
-                },
-                "night_dates": [
-                    "2026-09-28"
-                ],
-                "longest_night_sec": 4260,
-                "longest_night": "2026-09-28"
-            },
-            "photo": {
-                "title": "M38 + NGC 1907 — 1 ніч, 1 год 11 хв (хмарний стек)",
-                "img": "img/m38.jpg",
-                "thumb": "img/m38_t.jpg",
-                "webp": "img/m38.webp",
-                "thumb_webp": "img/m38_t.webp",
-                "w": 1800,
-                "h": 999,
-                "date": "2026-09-29",
-                "astrobin": "https://app.astrobin.com/i/cre17o"
-            },
-            "flyby": {
-                "loop": "vid/m38.mp4",
-                "poster": "vid/m38.jpg",
+                "loop": "vid/ngc-869.mp4",
+                "poster": "vid/ngc-869.jpg",
                 "w": 540,
                 "h": 816,
                 "youtube": null,
@@ -1750,71 +1495,6 @@
             "difficulty": "easy",
             "target_min": 60,
             "percent": 34,
-            "status": "progress"
-        },
-        {
-            "id": 23,
-            "slug": "m36",
-            "designation": "M 36",
-            "name": "Розсіяне скупчення",
-            "type": "cluster",
-            "constellation": "Візничий",
-            "nights": 1,
-            "integration_sec": 5850,
-            "first": "2026-09-30",
-            "last": "2026-09-30",
-            "text": {
-                "description_uk": "Розсіяне скупчення M36 у Візничому, наймолодше з трійки скупчень Мессьє в цьому сузір'ї: близько двадцяти п'яти мільйонів років, кілька десятків гарячих блакитних зір і жодного червоного гіганта, бо жодна зоря ще не встигла постаріти. На небі воно компактне, розміром з третину Місяця, і схоже на зменшені Плеяди.",
-                "description_en": "Open cluster M36 in Auriga, the youngest of the three Messier clusters in this constellation: about twenty-five million years old, a few dozen hot blue stars and not a single red giant, because none of the stars has had time to age. In the sky it is compact, a third of the Moon across, and looks like a miniature Pleiades.",
-                "story_uk": "Одна ніч по тридцять секунд без фільтра, з трохи вищим підсиленням, ніж зазвичай для скупчень. Блакитні зорі на темному фоні вийшли чисто, і мету закрито за одну сесію. Разом із M37 і M38 це трійка Візничого, яку зручно знімати в один вечір поспіль.",
-                "story_en": "One night of thirty-second frames without a filter, with slightly higher gain than usual for clusters. The blue stars on the dark background came out clean, and the goal was closed in one session. Together with M37 and M38 it forms the Auriga trio, convenient to shoot one after another in a single evening.",
-                "distance_ly": 4100,
-                "angular_size": "≈ 12′",
-                "en_auto": false
-            },
-            "shooting": {
-                "sessions": 1,
-                "frames": 195,
-                "exposures": [
-                    30
-                ],
-                "filters": [
-                    "Без фільтра"
-                ],
-                "telescopes": [
-                    "DWARF Mini"
-                ],
-                "nights_by_month": {
-                    "2026-09": 1
-                },
-                "night_dates": [
-                    "2026-09-29"
-                ],
-                "longest_night_sec": 5850,
-                "longest_night": "2026-09-29"
-            },
-            "photo": {
-                "title": "M36 — розсіяне скупчення у Візничому, 1 год 37 хв (v5, фінал)",
-                "img": "img/m36.jpg",
-                "thumb": "img/m36_t.jpg",
-                "webp": "img/m36.webp",
-                "thumb_webp": "img/m36_t.webp",
-                "w": 1200,
-                "h": 800,
-                "date": "2026-09-30",
-                "astrobin": null
-            },
-            "flyby": {
-                "loop": "vid/m36.mp4",
-                "poster": "vid/m36.jpg",
-                "w": 540,
-                "h": 816,
-                "youtube": null,
-                "tiktok": null
-            },
-            "difficulty": "easy",
-            "target_min": 60,
-            "percent": 33,
             "status": "progress"
         },
         {
@@ -1883,6 +1563,71 @@
             "difficulty": "easy",
             "target_min": 90,
             "percent": 32,
+            "status": "progress"
+        },
+        {
+            "id": 8,
+            "slug": "m34",
+            "designation": "M 34",
+            "name": "Розсіяне скупчення",
+            "type": "cluster",
+            "constellation": "Персей",
+            "nights": 1,
+            "integration_sec": 2220,
+            "first": "2026-08-24",
+            "last": "2026-08-24",
+            "text": {
+                "description_uk": "Розсіяне скупчення M34 в Персеї, приблизно сотня зір віком близько двохсот мільйонів років, розкиданих на площі з повний Місяць. У бінокль воно видно як туманну плямку, у телескоп розпадається на окремі яскраві зорі. Скупчення лежить на півдорозі між Альголем і Альмахом, тож знайти його легко, а для міського балкона це вдячна ціль: яскраві зорі не бояться засвічення.",
+                "description_en": "Open cluster M34 in Perseus, roughly a hundred stars about two hundred million years old, scattered over an area the size of the full Moon. In binoculars it is a hazy patch; a telescope resolves it into individual bright stars. The cluster lies halfway between Algol and Almach, so it is easy to find, and for a city balcony it is a rewarding target: bright stars do not mind light pollution.",
+                "story_uk": "Одна ніч по тридцять секунд без фільтра, і скупчення закрито: яскравим зорям на міському небі не потрібні години. Складність була лише в тому, щоб не пересвітити найяскравіші зорі й не загубити дрібні, тому витримка коротка, а кадрів багато. Це типовий «швидкий» об'єкт челенджу між довгими серіями туманностей.",
+                "story_en": "One night of thirty-second frames without a filter, and the cluster is closed: bright stars in a city sky do not need hours. The only difficulty was not clipping the brightest stars while keeping the faint ones, hence the short exposure and many frames. It is a typical 'quick' challenge object between long nebula series.",
+                "distance_ly": 1500,
+                "angular_size": "≈ 35′",
+                "en_auto": false
+            },
+            "shooting": {
+                "sessions": 1,
+                "frames": 74,
+                "exposures": [
+                    30
+                ],
+                "filters": [
+                    "Без фільтра"
+                ],
+                "telescopes": [
+                    "DWARF Mini"
+                ],
+                "nights_by_month": {
+                    "2026-08": 1
+                },
+                "night_dates": [
+                    "2026-08-23"
+                ],
+                "longest_night_sec": 2220,
+                "longest_night": "2026-08-23"
+            },
+            "photo": {
+                "title": "Розсіяне скупчення M34",
+                "img": "img/m34.jpg",
+                "thumb": "img/m34_t.jpg",
+                "webp": "img/m34.webp",
+                "thumb_webp": "img/m34_t.webp",
+                "w": 1200,
+                "h": 900,
+                "date": "2026-08-24",
+                "astrobin": null
+            },
+            "flyby": {
+                "loop": "vid/m34.mp4",
+                "poster": "vid/m34.jpg",
+                "w": 540,
+                "h": 816,
+                "youtube": null,
+                "tiktok": null
+            },
+            "difficulty": "easy",
+            "target_min": 60,
+            "percent": 30,
             "status": "progress"
         },
         {
@@ -1957,6 +1702,71 @@
             "status": "progress"
         },
         {
+            "id": 36,
+            "slug": "m51",
+            "designation": "M 51",
+            "name": "Галактика Вир",
+            "type": "galaxy",
+            "constellation": "Гончі Пси",
+            "nights": 1,
+            "integration_sec": 17220,
+            "first": "2026-11-29",
+            "last": "2026-11-29",
+            "text": {
+                "description_uk": "Галактика Вир у Гончих Псах, перша галактика, у якої побачили спіральну структуру: лорд Росс замалював її рукави 1845 року у велетенський телескоп. Ми дивимось на неї плазом, і рукави розгорнуті як на схемі. На кінці одного з них повисла менша галактика NGC 5195, яка пролетіла крізь диск Виру кілька сотень мільйонів років тому і саме цим збурила його спіраль.",
+                "description_en": "The Whirlpool Galaxy in Canes Venatici, the first galaxy in which spiral structure was seen: Lord Rosse sketched its arms in 1845 with a giant telescope. We view it face-on, and the arms are laid out like a diagram. At the end of one arm hangs the smaller galaxy NGC 5195, which passed through the Whirlpool's disk a few hundred million years ago and in doing so stirred up its spiral.",
+                "story_uk": null,
+                "story_en": null,
+                "distance_ly": 23000000,
+                "angular_size": "11′ × 7′",
+                "en_auto": false
+            },
+            "shooting": {
+                "sessions": 1,
+                "frames": 295,
+                "exposures": [
+                    60
+                ],
+                "filters": [
+                    "Без фільтра"
+                ],
+                "telescopes": [
+                    "DWARF Mini"
+                ],
+                "nights_by_month": {
+                    "2026-11": 1
+                },
+                "night_dates": [
+                    "2026-11-28"
+                ],
+                "longest_night_sec": 17220,
+                "longest_night": "2026-11-28"
+            },
+            "photo": {
+                "title": "M 51 — Галактика Вир, кроп 900 (v2)",
+                "img": "img/m51.jpg",
+                "thumb": "img/m51_t.jpg",
+                "webp": "img/m51.webp",
+                "thumb_webp": "img/m51_t.webp",
+                "w": 900,
+                "h": 600,
+                "date": "2026-11-29",
+                "astrobin": null
+            },
+            "flyby": {
+                "loop": "vid/m51.mp4",
+                "poster": "vid/m51.jpg",
+                "w": 540,
+                "h": 816,
+                "youtube": null,
+                "tiktok": null
+            },
+            "difficulty": "hard",
+            "target_min": 480,
+            "percent": 30,
+            "status": "progress"
+        },
+        {
             "id": 48,
             "slug": "ngc-281",
             "designation": "NGC 281",
@@ -2023,72 +1833,6 @@
             },
             "difficulty": "normal",
             "target_min": 240,
-            "percent": 30,
-            "status": "progress"
-        },
-        {
-            "id": 14,
-            "slug": "ngc-2403",
-            "designation": "C 7",
-            "name": "Галактика в Жирафі (NGC 2403)",
-            "type": "galaxy",
-            "constellation": "Жирафа",
-            "nights": 2,
-            "integration_sec": 10440,
-            "first": "2026-09-05",
-            "last": "2026-09-08",
-            "text": {
-                "description_uk": "Спіральна галактика в Жирафі, член групи M81, одна з найближчих спіралей поза нашою Місцевою групою. Вона нахилена до нас і показує клаптикуваті рукави, усіяні рожевими областями зореутворення; найбільша з них, NGC 2404, видна навіть у невеликі телескопи. Галактика лежить високо на півночі, тому з балкона доступна майже цілий рік.",
-                "description_en": "A spiral galaxy in Camelopardalis, a member of the M81 group and one of the nearest spirals outside our Local Group. Tilted towards us, it shows patchy arms dotted with pink star-forming regions; the largest, NGC 2404, is visible even in small telescopes. The galaxy sits high in the north, so it is reachable from the balcony almost all year round.",
-                "story_uk": "Дві ночі по тридцять секунд без фільтра на галактику, яку DWARF Mini показує невеликою овальною плямою з натяком на рукави. Вона стоїть високо на півночі, тож дах не заважає, а от широкий спектр і міське засвічення обмежують деталі. Мета ще збирає світло: галактиці потрібні темніші ночі та довша серія.",
-                "story_en": "Two nights of thirty-second frames without a filter on a galaxy that the DWARF Mini shows as a small oval patch with a hint of arms. It sits high in the north, so the roof does not interfere, but broadband and city light pollution limit the detail. The goal is still gathering light: the galaxy needs darker nights and a longer series.",
-                "distance_ly": 8000000,
-                "angular_size": "22′ × 12′",
-                "en_auto": false
-            },
-            "shooting": {
-                "sessions": 2,
-                "frames": 355,
-                "exposures": [
-                    30
-                ],
-                "filters": [
-                    "Без фільтра"
-                ],
-                "telescopes": [
-                    "DWARF Mini"
-                ],
-                "nights_by_month": {
-                    "2026-09": 2
-                },
-                "night_dates": [
-                    "2026-09-04",
-                    "2026-09-07"
-                ],
-                "longest_night_sec": 5280,
-                "longest_night": "2026-09-07"
-            },
-            "photo": {
-                "title": "NGC 2403 у повному полі",
-                "img": "img/ngc-2403.jpg",
-                "thumb": "img/ngc-2403_t.jpg",
-                "webp": "img/ngc-2403.webp",
-                "thumb_webp": "img/ngc-2403_t.webp",
-                "w": 1800,
-                "h": 995,
-                "date": "2026-09-08",
-                "astrobin": null
-            },
-            "flyby": {
-                "loop": "vid/ngc-2403.mp4",
-                "poster": "vid/ngc-2403.jpg",
-                "w": 540,
-                "h": 816,
-                "youtube": "https://www.youtube.com/shorts/0LGytYe6aJQ",
-                "tiktok": "https://www.tiktok.com/@nebo_blyzhche/video/7709209281576439061"
-            },
-            "difficulty": "hard",
-            "target_min": 480,
             "percent": 29,
             "status": "progress"
         },
@@ -2157,6 +1901,136 @@
             "difficulty": "normal",
             "target_min": 240,
             "percent": 28,
+            "status": "progress"
+        },
+        {
+            "id": 24,
+            "slug": "m37",
+            "designation": "M 37",
+            "name": "Розсіяне скупчення",
+            "type": "cluster",
+            "constellation": "Візничий",
+            "nights": 1,
+            "integration_sec": 3480,
+            "first": "2026-09-29",
+            "last": "2026-09-29",
+            "text": {
+                "description_uk": "M37, найбагатше з трьох розсіяних скупчень Візничого: понад п'ятсот зір на площі з півмісяця, вік близько трьохсот мільйонів років. У центрі помітна помаранчева зоря, червоний гігант, а навколо рівне розсипане поле дрібних зір, через яке скупчення часто порівнюють з жменею пилу. У телескоп воно одне з найгарніших скупчень зимового неба.",
+                "description_en": "M37, the richest of the three open clusters in Auriga: more than five hundred stars over an area half the Moon across, about three hundred million years old. An orange star, a red giant, marks the centre, surrounded by an even field of fine stars that gets the cluster compared to a handful of dust. In a telescope it is one of the prettiest clusters of the winter sky.",
+                "story_uk": "Одна ніч по тридцять секунд без фільтра. Серед трьох скупчень Візничого це найщільніше, і саме тут апарат показує межу роздільності: дрібні зорі в центрі починають зливатись. Помаранчевий гігант у середині видно виразно. Мету закрито, а повертатись варто лише в ніч з дуже спокійним повітрям.",
+                "story_en": "One night of thirty-second frames without a filter. Of the three Auriga clusters this is the densest, and here the device shows its resolution limit: the fine stars in the centre start to merge. The orange giant in the middle stands out clearly. The goal is reached; a return is only worth it on a night of very steady air.",
+                "distance_ly": 4500,
+                "angular_size": "≈ 24′",
+                "en_auto": false
+            },
+            "shooting": {
+                "sessions": 1,
+                "frames": 118,
+                "exposures": [
+                    30
+                ],
+                "filters": [
+                    "Без фільтра"
+                ],
+                "telescopes": [
+                    "DWARF Mini"
+                ],
+                "nights_by_month": {
+                    "2026-09": 1
+                },
+                "night_dates": [
+                    "2026-09-28"
+                ],
+                "longest_night_sec": 3480,
+                "longest_night": "2026-09-28"
+            },
+            "photo": {
+                "title": "M37 — 58 хв, v3 (м'якші світла)",
+                "img": "img/m37.jpg",
+                "thumb": "img/m37_t.jpg",
+                "webp": "img/m37.webp",
+                "thumb_webp": "img/m37_t.webp",
+                "w": 1800,
+                "h": 999,
+                "date": "2026-09-29",
+                "astrobin": "https://app.astrobin.com/i/0nwh9k"
+            },
+            "flyby": {
+                "loop": "vid/m37.mp4",
+                "poster": "vid/m37.jpg",
+                "w": 540,
+                "h": 816,
+                "youtube": null,
+                "tiktok": null
+            },
+            "difficulty": "easy",
+            "target_min": 60,
+            "percent": 25,
+            "status": "progress"
+        },
+        {
+            "id": 25,
+            "slug": "m38",
+            "designation": "M 38",
+            "name": "Розсіяне скупчення",
+            "type": "cluster",
+            "constellation": "Візничий",
+            "nights": 1,
+            "integration_sec": 4260,
+            "first": "2026-09-29",
+            "last": "2026-09-29",
+            "text": {
+                "description_uk": "Розсіяне скупчення M38 у Візничому, середнє за віком з трьох скупчень сузір'я: близько двохсот двадцяти мільйонів років. Його найяскравіші зорі складаються в хрестоподібний або, як часто пишуть, у схожий на грецьку літеру π візерунок. Поруч, у тому самому полі, видно менше й тьмяніше скупчення NGC 1907, яке лише випадково опинилось на промені зору.",
+                "description_en": "Open cluster M38 in Auriga, the middle one in age of the constellation's three clusters: about two hundred and twenty million years old. Its brightest stars form a cross-shaped, or as often written, a Greek-letter-π pattern. In the same field sits the smaller and fainter cluster NGC 1907, which only happens to lie along the same line of sight.",
+                "story_uk": "Одна ніч по тридцять секунд без фільтра. Хрестоподібний візерунок яскравих зір видно одразу, а сусіднє NGC 1907 на міському небі ледь вгадується як згусток дрібних зір у кутку поля. Мету для яскравих скупчень закрито за одну сесію.",
+                "story_en": "One night of thirty-second frames without a filter. The cross-shaped pattern of bright stars is visible at once, while the neighbouring NGC 1907 in a city sky is barely a knot of faint stars in the corner of the field. The goal for bright clusters was closed in one session.",
+                "distance_ly": 4200,
+                "angular_size": "≈ 21′",
+                "en_auto": false
+            },
+            "shooting": {
+                "sessions": 1,
+                "frames": 143,
+                "exposures": [
+                    30
+                ],
+                "filters": [
+                    "Без фільтра"
+                ],
+                "telescopes": [
+                    "DWARF Mini"
+                ],
+                "nights_by_month": {
+                    "2026-09": 1
+                },
+                "night_dates": [
+                    "2026-09-28"
+                ],
+                "longest_night_sec": 4260,
+                "longest_night": "2026-09-28"
+            },
+            "photo": {
+                "title": "M38 + NGC 1907 — 1 ніч, 1 год 11 хв (хмарний стек)",
+                "img": "img/m38.jpg",
+                "thumb": "img/m38_t.jpg",
+                "webp": "img/m38.webp",
+                "thumb_webp": "img/m38_t.webp",
+                "w": 1800,
+                "h": 999,
+                "date": "2026-09-29",
+                "astrobin": "https://app.astrobin.com/i/cre17o"
+            },
+            "flyby": {
+                "loop": "vid/m38.mp4",
+                "poster": "vid/m38.jpg",
+                "w": 540,
+                "h": 816,
+                "youtube": null,
+                "tiktok": null
+            },
+            "difficulty": "easy",
+            "target_min": 60,
+            "percent": 25,
             "status": "progress"
         },
         {
@@ -2372,6 +2246,137 @@
             "status": "progress"
         },
         {
+            "id": 23,
+            "slug": "m36",
+            "designation": "M 36",
+            "name": "Розсіяне скупчення",
+            "type": "cluster",
+            "constellation": "Візничий",
+            "nights": 1,
+            "integration_sec": 5850,
+            "first": "2026-09-30",
+            "last": "2026-09-30",
+            "text": {
+                "description_uk": "Розсіяне скупчення M36 у Візничому, наймолодше з трійки скупчень Мессьє в цьому сузір'ї: близько двадцяти п'яти мільйонів років, кілька десятків гарячих блакитних зір і жодного червоного гіганта, бо жодна зоря ще не встигла постаріти. На небі воно компактне, розміром з третину Місяця, і схоже на зменшені Плеяди.",
+                "description_en": "Open cluster M36 in Auriga, the youngest of the three Messier clusters in this constellation: about twenty-five million years old, a few dozen hot blue stars and not a single red giant, because none of the stars has had time to age. In the sky it is compact, a third of the Moon across, and looks like a miniature Pleiades.",
+                "story_uk": "Одна ніч по тридцять секунд без фільтра, з трохи вищим підсиленням, ніж зазвичай для скупчень. Блакитні зорі на темному фоні вийшли чисто, і мету закрито за одну сесію. Разом із M37 і M38 це трійка Візничого, яку зручно знімати в один вечір поспіль.",
+                "story_en": "One night of thirty-second frames without a filter, with slightly higher gain than usual for clusters. The blue stars on the dark background came out clean, and the goal was closed in one session. Together with M37 and M38 it forms the Auriga trio, convenient to shoot one after another in a single evening.",
+                "distance_ly": 4100,
+                "angular_size": "≈ 12′",
+                "en_auto": false
+            },
+            "shooting": {
+                "sessions": 1,
+                "frames": 195,
+                "exposures": [
+                    30
+                ],
+                "filters": [
+                    "Без фільтра"
+                ],
+                "telescopes": [
+                    "DWARF Mini"
+                ],
+                "nights_by_month": {
+                    "2026-09": 1
+                },
+                "night_dates": [
+                    "2026-09-29"
+                ],
+                "longest_night_sec": 5850,
+                "longest_night": "2026-09-29"
+            },
+            "photo": {
+                "title": "M36 — розсіяне скупчення у Візничому, 1 год 37 хв (v5, фінал)",
+                "img": "img/m36.jpg",
+                "thumb": "img/m36_t.jpg",
+                "webp": "img/m36.webp",
+                "thumb_webp": "img/m36_t.webp",
+                "w": 1200,
+                "h": 800,
+                "date": "2026-09-30",
+                "astrobin": null
+            },
+            "flyby": {
+                "loop": "vid/m36.mp4",
+                "poster": "vid/m36.jpg",
+                "w": 540,
+                "h": 816,
+                "youtube": null,
+                "tiktok": null
+            },
+            "difficulty": "easy",
+            "target_min": 60,
+            "percent": 24,
+            "status": "progress"
+        },
+        {
+            "id": 14,
+            "slug": "ngc-2403",
+            "designation": "C 7",
+            "name": "Галактика в Жирафі (NGC 2403)",
+            "type": "galaxy",
+            "constellation": "Жирафа",
+            "nights": 2,
+            "integration_sec": 10440,
+            "first": "2026-09-05",
+            "last": "2026-09-08",
+            "text": {
+                "description_uk": "Спіральна галактика в Жирафі, член групи M81, одна з найближчих спіралей поза нашою Місцевою групою. Вона нахилена до нас і показує клаптикуваті рукави, усіяні рожевими областями зореутворення; найбільша з них, NGC 2404, видна навіть у невеликі телескопи. Галактика лежить високо на півночі, тому з балкона доступна майже цілий рік.",
+                "description_en": "A spiral galaxy in Camelopardalis, a member of the M81 group and one of the nearest spirals outside our Local Group. Tilted towards us, it shows patchy arms dotted with pink star-forming regions; the largest, NGC 2404, is visible even in small telescopes. The galaxy sits high in the north, so it is reachable from the balcony almost all year round.",
+                "story_uk": "Дві ночі по тридцять секунд без фільтра на галактику, яку DWARF Mini показує невеликою овальною плямою з натяком на рукави. Вона стоїть високо на півночі, тож дах не заважає, а от широкий спектр і міське засвічення обмежують деталі. Мета ще збирає світло: галактиці потрібні темніші ночі та довша серія.",
+                "story_en": "Two nights of thirty-second frames without a filter on a galaxy that the DWARF Mini shows as a small oval patch with a hint of arms. It sits high in the north, so the roof does not interfere, but broadband and city light pollution limit the detail. The goal is still gathering light: the galaxy needs darker nights and a longer series.",
+                "distance_ly": 8000000,
+                "angular_size": "22′ × 12′",
+                "en_auto": false
+            },
+            "shooting": {
+                "sessions": 2,
+                "frames": 355,
+                "exposures": [
+                    30
+                ],
+                "filters": [
+                    "Без фільтра"
+                ],
+                "telescopes": [
+                    "DWARF Mini"
+                ],
+                "nights_by_month": {
+                    "2026-09": 2
+                },
+                "night_dates": [
+                    "2026-09-04",
+                    "2026-09-07"
+                ],
+                "longest_night_sec": 5280,
+                "longest_night": "2026-09-07"
+            },
+            "photo": {
+                "title": "NGC 2403 у повному полі",
+                "img": "img/ngc-2403.jpg",
+                "thumb": "img/ngc-2403_t.jpg",
+                "webp": "img/ngc-2403.webp",
+                "thumb_webp": "img/ngc-2403_t.webp",
+                "w": 1800,
+                "h": 995,
+                "date": "2026-09-08",
+                "astrobin": null
+            },
+            "flyby": {
+                "loop": "vid/ngc-2403.mp4",
+                "poster": "vid/ngc-2403.jpg",
+                "w": 540,
+                "h": 816,
+                "youtube": "https://www.youtube.com/shorts/0LGytYe6aJQ",
+                "tiktok": "https://www.tiktok.com/@nebo_blyzhche/video/7709209281576439061"
+            },
+            "difficulty": "hard",
+            "target_min": 480,
+            "percent": 23,
+            "status": "progress"
+        },
+        {
             "id": 29,
             "slug": "ngc-2264",
             "designation": "NGC 2264",
@@ -2438,200 +2443,6 @@
             "difficulty": "normal",
             "target_min": 240,
             "percent": 22,
-            "status": "progress"
-        },
-        {
-            "id": 35,
-            "slug": "m78",
-            "designation": "M 78",
-            "name": "Відбивна туманність",
-            "type": "nebula",
-            "constellation": "Оріон",
-            "nights": 5,
-            "integration_sec": 13470,
-            "first": "2026-10-08",
-            "last": "2026-12-02",
-            "text": {
-                "description_uk": "M78 в Оріоні, найяскравіша відбивна туманність неба: хмара пилу, яка не світиться сама, а відбиває блакитне світло двох молодих зір усередині. Вона частина величезної хмари Оріона, тієї самої, з якої народилась Велика туманність. На знімках М78 нагадує туманний привид з двома очима, а навколо неї темні смуги пилу, крізь які зорі ледь просвічують.",
-                "description_en": "M78 in Orion, the brightest reflection nebula in the sky: a cloud of dust that does not shine by itself but reflects the blue light of two young stars inside it. It is part of the huge Orion cloud, the same one the Great Nebula was born from. In photographs M78 resembles a hazy ghost with two eyes, surrounded by dark dust lanes through which the stars barely show.",
-                "story_uk": null,
-                "story_en": null,
-                "distance_ly": 1600,
-                "angular_size": "8′ × 6′",
-                "en_auto": false
-            },
-            "shooting": {
-                "sessions": 6,
-                "frames": 474,
-                "exposures": [
-                    30,
-                    60
-                ],
-                "filters": [
-                    "Без фільтра"
-                ],
-                "telescopes": [
-                    "DWARF Mini"
-                ],
-                "nights_by_month": {
-                    "2026-10": 2,
-                    "2026-11": 2,
-                    "2026-12": 1
-                },
-                "night_dates": [
-                    "2026-10-07",
-                    "2026-10-08",
-                    "2026-11-22",
-                    "2026-11-29",
-                    "2026-12-02"
-                ],
-                "longest_night_sec": 4860,
-                "longest_night": "2026-11-22"
-            },
-            "photo": {
-                "title": "M 78: п'ять ночей, 3 год 13 хв (кроп 900, v4)",
-                "img": "img/m78.jpg",
-                "thumb": "img/m78_t.jpg",
-                "webp": "img/m78.webp",
-                "thumb_webp": "img/m78_t.webp",
-                "w": 900,
-                "h": 600,
-                "date": "2026-12-02",
-                "astrobin": null
-            },
-            "flyby": {
-                "loop": "vid/m78.mp4",
-                "poster": "vid/m78.jpg",
-                "w": 540,
-                "h": 816,
-                "youtube": null,
-                "tiktok": null
-            },
-            "difficulty": "very_hard",
-            "target_min": 480,
-            "percent": 20,
-            "status": "progress"
-        },
-        {
-            "id": 45,
-            "slug": "c-44",
-            "designation": "C 44",
-            "name": "Галактика NGC 7479",
-            "type": "galaxy",
-            "constellation": "Пегас",
-            "nights": 3,
-            "integration_sec": 13080,
-            "first": "2026-09-20",
-            "last": "2026-10-02",
-            "text": {
-                "description_uk": "NGC 7479 у Пегасі, спіральна галактика з виразною перемичкою, від кінців якої відходять два асиметричні рукави; за силует її прозвали Галактикою Супермена. Асиметрія, ймовірно, слід недавнього злиття з меншою галактикою. У ядрі активне зореутворення, а в радіодіапазоні видно струмінь, закручений у протилежний бік від рукавів, що для спіралей велика рідкість.",
-                "description_en": "NGC 7479 in Pegasus, a spiral galaxy with a prominent bar from whose ends two asymmetric arms extend; its silhouette earned it the nickname Superman Galaxy. The asymmetry is probably the trace of a recent merger with a smaller galaxy. Star formation is active in the nucleus, and in radio a jet is seen winding the opposite way to the arms, a great rarity among spirals.",
-                "story_uk": "Маленька далека галактика, яку DWARF Mini показує як кілька десятків пікселів з натяком на перемичку. Три вечірні сесії без фільтра по 15 і 30 секунд, з блендою від вуличних ліхтарів, які до опівночі дають помітний градієнт з одного боку кадру. Результат чесний: форму впізнати можна, деталі рукавів ні. Це межа апарата для галактик на ста мільйонах світлових років.",
-                "story_en": "A small distant galaxy that the DWARF Mini renders as a few dozen pixels with a hint of a bar. Three evening sessions without a filter at 15 and 30 seconds, with a dew shield against the street lights, which until midnight leave a visible gradient on one side of the frame. The result is honest: the shape is recognisable, the arm details are not. This is the device's limit for galaxies a hundred million light-years away.",
-                "distance_ly": 105000000,
-                "angular_size": "4′ × 3′",
-                "en_auto": false
-            },
-            "shooting": {
-                "sessions": 3,
-                "frames": 540,
-                "exposures": [
-                    15,
-                    30
-                ],
-                "filters": [
-                    "Без фільтра"
-                ],
-                "telescopes": [
-                    "DWARF Mini"
-                ],
-                "nights_by_month": {
-                    "2026-09": 1,
-                    "2026-10": 2
-                },
-                "night_dates": [
-                    "2026-09-20",
-                    "2026-10-01",
-                    "2026-10-02"
-                ],
-                "longest_night_sec": 5730,
-                "longest_night": "2026-10-02"
-            },
-            "photo": {
-                "title": "C 44 NGC 7479: кроп 420×2, дві ночі, 2 год 50 хв",
-                "img": "img/c-44.jpg",
-                "thumb": "img/c-44_t.jpg",
-                "webp": "img/c-44.webp",
-                "thumb_webp": "img/c-44_t.webp",
-                "w": 840,
-                "h": 840,
-                "date": "2026-10-02",
-                "astrobin": null
-            },
-            "difficulty": "hard",
-            "target_min": 480,
-            "percent": 20,
-            "status": "progress"
-        },
-        {
-            "id": 73,
-            "slug": "c-23",
-            "designation": "C 23",
-            "name": "Галактика NGC 891",
-            "type": "galaxy",
-            "constellation": null,
-            "nights": 4,
-            "integration_sec": 6990,
-            "first": "2026-10-10",
-            "last": "2026-10-21",
-            "text": {
-                "description_uk": null,
-                "description_en": null,
-                "story_uk": null,
-                "story_en": null,
-                "distance_ly": null,
-                "angular_size": null,
-                "en_auto": false
-            },
-            "shooting": {
-                "sessions": 5,
-                "frames": 430,
-                "exposures": [
-                    30
-                ],
-                "filters": [
-                    "Без фільтра"
-                ],
-                "telescopes": [
-                    "DWARF Mini"
-                ],
-                "nights_by_month": {
-                    "2026-10": 5
-                },
-                "night_dates": [
-                    "2026-10-10",
-                    "2026-10-11",
-                    "2026-10-12",
-                    "2026-10-19",
-                    "2026-10-21"
-                ],
-                "longest_night_sec": 2430,
-                "longest_night": "2026-10-11"
-            },
-            "photo": {
-                "title": "NGC 891 — ФІНАЛ v3, кроп 60 % (2 год 04 хв)",
-                "img": "img/c-23.jpg",
-                "thumb": "img/c-23_t.jpg",
-                "webp": "img/c-23.webp",
-                "thumb_webp": "img/c-23_t.webp",
-                "w": 981,
-                "h": 654,
-                "date": "2026-10-12",
-                "astrobin": "https://app.astrobin.com/i/4yluk2"
-            },
-            "difficulty": null,
-            "target_min": 300,
-            "percent": 19,
             "status": "progress"
         },
         {
@@ -2705,28 +2516,100 @@
             "status": "progress"
         },
         {
-            "id": 43,
-            "slug": "c-30",
-            "designation": "C 30",
-            "name": "Галактика NGC 7331 + SN 2026aaiv",
-            "type": "galaxy",
-            "constellation": "Пегас",
-            "nights": 9,
-            "integration_sec": 14175,
-            "first": "2026-09-12",
-            "last": "2026-10-21",
+            "id": 35,
+            "slug": "m78",
+            "designation": "M 78",
+            "name": "Відбивна туманність",
+            "type": "nebula",
+            "constellation": "Оріон",
+            "nights": 5,
+            "integration_sec": 13470,
+            "first": "2026-10-08",
+            "last": "2026-12-02",
             "text": {
-                "description_uk": "NGC 7331 у Пегасі, велика спіральна галактика, схожа на Чумацький Шлях розміром і формою, нахилена до нас так, що видно і диск, і пилові смуги. За нею в тому самому полі кілька значно дальших галактик, які лише здаються її супутниками. У 2026 році в NGC 7331 спалахнула наднова SN 2026aaiv, і ця сторінка зберігає кадри з нею: зорю, яка на кілька тижнів світила як мільярди звичайних.",
-                "description_en": "NGC 7331 in Pegasus, a large spiral galaxy similar to the Milky Way in size and shape, tilted so that both the disk and the dust lanes are visible. Behind it in the same field lie several much more distant galaxies that only appear to be its companions. In 2026 supernova SN 2026aaiv flared up in NGC 7331, and this page keeps the frames with it: a star that for a few weeks shone like billions of ordinary ones.",
-                "story_uk": "Ця галактика потрапила в серію через наднову: п'ять ночей без фільтра по 15 і 30 секунд, щоб зафіксувати SN 2026aaiv і встигнути, поки вона не згасла. Сама галактика з балкона мала й невиразна, але наднова на її краю видна впевнено, і кадри з різних ночей показують, як міняється її яскравість. Це єдиний об'єкт челенджу, знятий заради події, а не заради галактики.",
-                "story_en": "This galaxy entered the series because of the supernova: five nights without a filter at 15 and 30 seconds, to record SN 2026aaiv before it faded. From a balcony the galaxy itself is small and unassuming, but the supernova on its edge stands out confidently, and frames from different nights show its brightness changing. It is the only object in the challenge shot for the event rather than for the galaxy.",
-                "distance_ly": 40000000,
-                "angular_size": "10′ × 4′",
+                "description_uk": "M78 в Оріоні, найяскравіша відбивна туманність неба: хмара пилу, яка не світиться сама, а відбиває блакитне світло двох молодих зір усередині. Вона частина величезної хмари Оріона, тієї самої, з якої народилась Велика туманність. На знімках М78 нагадує туманний привид з двома очима, а навколо неї темні смуги пилу, крізь які зорі ледь просвічують.",
+                "description_en": "M78 in Orion, the brightest reflection nebula in the sky: a cloud of dust that does not shine by itself but reflects the blue light of two young stars inside it. It is part of the huge Orion cloud, the same one the Great Nebula was born from. In photographs M78 resembles a hazy ghost with two eyes, surrounded by dark dust lanes through which the stars barely show.",
+                "story_uk": null,
+                "story_en": null,
+                "distance_ly": 1600,
+                "angular_size": "8′ × 6′",
                 "en_auto": false
             },
             "shooting": {
-                "sessions": 9,
-                "frames": 925,
+                "sessions": 6,
+                "frames": 474,
+                "exposures": [
+                    30,
+                    60
+                ],
+                "filters": [
+                    "Без фільтра"
+                ],
+                "telescopes": [
+                    "DWARF Mini"
+                ],
+                "nights_by_month": {
+                    "2026-10": 2,
+                    "2026-11": 2,
+                    "2026-12": 1
+                },
+                "night_dates": [
+                    "2026-10-07",
+                    "2026-10-08",
+                    "2026-11-22",
+                    "2026-11-29",
+                    "2026-12-02"
+                ],
+                "longest_night_sec": 4860,
+                "longest_night": "2026-11-22"
+            },
+            "photo": {
+                "title": "M 78: п'ять ночей, 3 год 13 хв (кроп 900, v4)",
+                "img": "img/m78.jpg",
+                "thumb": "img/m78_t.jpg",
+                "webp": "img/m78.webp",
+                "thumb_webp": "img/m78_t.webp",
+                "w": 900,
+                "h": 600,
+                "date": "2026-12-02",
+                "astrobin": null
+            },
+            "flyby": {
+                "loop": "vid/m78.mp4",
+                "poster": "vid/m78.jpg",
+                "w": 540,
+                "h": 816,
+                "youtube": null,
+                "tiktok": null
+            },
+            "difficulty": "very_hard",
+            "target_min": 480,
+            "percent": 15,
+            "status": "progress"
+        },
+        {
+            "id": 45,
+            "slug": "c-44",
+            "designation": "C 44",
+            "name": "Галактика NGC 7479",
+            "type": "galaxy",
+            "constellation": "Пегас",
+            "nights": 3,
+            "integration_sec": 13080,
+            "first": "2026-09-20",
+            "last": "2026-10-02",
+            "text": {
+                "description_uk": "NGC 7479 у Пегасі, спіральна галактика з виразною перемичкою, від кінців якої відходять два асиметричні рукави; за силует її прозвали Галактикою Супермена. Асиметрія, ймовірно, слід недавнього злиття з меншою галактикою. У ядрі активне зореутворення, а в радіодіапазоні видно струмінь, закручений у протилежний бік від рукавів, що для спіралей велика рідкість.",
+                "description_en": "NGC 7479 in Pegasus, a spiral galaxy with a prominent bar from whose ends two asymmetric arms extend; its silhouette earned it the nickname Superman Galaxy. The asymmetry is probably the trace of a recent merger with a smaller galaxy. Star formation is active in the nucleus, and in radio a jet is seen winding the opposite way to the arms, a great rarity among spirals.",
+                "story_uk": "Маленька далека галактика, яку DWARF Mini показує як кілька десятків пікселів з натяком на перемичку. Три вечірні сесії без фільтра по 15 і 30 секунд, з блендою від вуличних ліхтарів, які до опівночі дають помітний градієнт з одного боку кадру. Результат чесний: форму впізнати можна, деталі рукавів ні. Це межа апарата для галактик на ста мільйонах світлових років.",
+                "story_en": "A small distant galaxy that the DWARF Mini renders as a few dozen pixels with a hint of a bar. Three evening sessions without a filter at 15 and 30 seconds, with a dew shield against the street lights, which until midnight leave a visible gradient on one side of the frame. The result is honest: the shape is recognisable, the arm details are not. This is the device's limit for galaxies a hundred million light-years away.",
+                "distance_ly": 105000000,
+                "angular_size": "4′ × 3′",
+                "en_auto": false
+            },
+            "shooting": {
+                "sessions": 3,
+                "frames": 540,
                 "exposures": [
                     15,
                     30
@@ -2738,45 +2621,92 @@
                     "DWARF Mini"
                 ],
                 "nights_by_month": {
-                    "2026-09": 4,
-                    "2026-10": 5
+                    "2026-09": 1,
+                    "2026-10": 2
                 },
                 "night_dates": [
-                    "2026-09-12",
-                    "2026-09-17",
-                    "2026-09-19",
-                    "2026-09-24",
+                    "2026-09-20",
                     "2026-10-01",
-                    "2026-10-10",
-                    "2026-10-11",
-                    "2026-10-19",
-                    "2026-10-21"
+                    "2026-10-02"
                 ],
-                "longest_night_sec": 3240,
-                "longest_night": "2026-09-19"
+                "longest_night_sec": 5730,
+                "longest_night": "2026-10-02"
             },
             "photo": {
-                "title": "Справжня наука · новина: Swift завершив роботу",
-                "img": "img/c-30.jpg",
-                "thumb": "img/c-30_t.jpg",
-                "webp": "img/c-30.webp",
-                "thumb_webp": "img/c-30_t.webp",
-                "w": 1600,
-                "h": 1000,
-                "date": "2026-10-30",
+                "title": "C 44 NGC 7479: кроп 420×2, дві ночі, 2 год 50 хв",
+                "img": "img/c-44.jpg",
+                "thumb": "img/c-44_t.jpg",
+                "webp": "img/c-44.webp",
+                "thumb_webp": "img/c-44_t.webp",
+                "w": 840,
+                "h": 840,
+                "date": "2026-10-02",
                 "astrobin": null
-            },
-            "flyby": {
-                "loop": "vid/c-30.mp4",
-                "poster": "vid/c-30.jpg",
-                "w": 540,
-                "h": 816,
-                "youtube": "https://www.youtube.com/shorts/KYXbeiYIsd0",
-                "tiktok": "https://www.tiktok.com/@nebo_blyzhche/video/7713659080455261460"
             },
             "difficulty": "hard",
             "target_min": 480,
-            "percent": 16,
+            "percent": 15,
+            "status": "progress"
+        },
+        {
+            "id": 73,
+            "slug": "c-23",
+            "designation": "C 23",
+            "name": "Галактика NGC 891",
+            "type": "galaxy",
+            "constellation": null,
+            "nights": 4,
+            "integration_sec": 6990,
+            "first": "2026-10-10",
+            "last": "2026-10-21",
+            "text": {
+                "description_uk": null,
+                "description_en": null,
+                "story_uk": null,
+                "story_en": null,
+                "distance_ly": null,
+                "angular_size": null,
+                "en_auto": false
+            },
+            "shooting": {
+                "sessions": 5,
+                "frames": 430,
+                "exposures": [
+                    30
+                ],
+                "filters": [
+                    "Без фільтра"
+                ],
+                "telescopes": [
+                    "DWARF Mini"
+                ],
+                "nights_by_month": {
+                    "2026-10": 5
+                },
+                "night_dates": [
+                    "2026-10-10",
+                    "2026-10-11",
+                    "2026-10-12",
+                    "2026-10-19",
+                    "2026-10-21"
+                ],
+                "longest_night_sec": 2430,
+                "longest_night": "2026-10-11"
+            },
+            "photo": {
+                "title": "NGC 891 — ФІНАЛ v3, кроп 60 % (2 год 04 хв)",
+                "img": "img/c-23.jpg",
+                "thumb": "img/c-23_t.jpg",
+                "webp": "img/c-23.webp",
+                "thumb_webp": "img/c-23_t.webp",
+                "w": 981,
+                "h": 654,
+                "date": "2026-10-12",
+                "astrobin": "https://app.astrobin.com/i/4yluk2"
+            },
+            "difficulty": null,
+            "target_min": 300,
+            "percent": 14,
             "status": "progress"
         },
         {
@@ -2895,6 +2825,81 @@
             "status": "progress"
         },
         {
+            "id": 43,
+            "slug": "c-30",
+            "designation": "C 30",
+            "name": "Галактика NGC 7331 + SN 2026aaiv",
+            "type": "galaxy",
+            "constellation": "Пегас",
+            "nights": 9,
+            "integration_sec": 14175,
+            "first": "2026-09-12",
+            "last": "2026-10-21",
+            "text": {
+                "description_uk": "NGC 7331 у Пегасі, велика спіральна галактика, схожа на Чумацький Шлях розміром і формою, нахилена до нас так, що видно і диск, і пилові смуги. За нею в тому самому полі кілька значно дальших галактик, які лише здаються її супутниками. У 2026 році в NGC 7331 спалахнула наднова SN 2026aaiv, і ця сторінка зберігає кадри з нею: зорю, яка на кілька тижнів світила як мільярди звичайних.",
+                "description_en": "NGC 7331 in Pegasus, a large spiral galaxy similar to the Milky Way in size and shape, tilted so that both the disk and the dust lanes are visible. Behind it in the same field lie several much more distant galaxies that only appear to be its companions. In 2026 supernova SN 2026aaiv flared up in NGC 7331, and this page keeps the frames with it: a star that for a few weeks shone like billions of ordinary ones.",
+                "story_uk": "Ця галактика потрапила в серію через наднову: п'ять ночей без фільтра по 15 і 30 секунд, щоб зафіксувати SN 2026aaiv і встигнути, поки вона не згасла. Сама галактика з балкона мала й невиразна, але наднова на її краю видна впевнено, і кадри з різних ночей показують, як міняється її яскравість. Це єдиний об'єкт челенджу, знятий заради події, а не заради галактики.",
+                "story_en": "This galaxy entered the series because of the supernova: five nights without a filter at 15 and 30 seconds, to record SN 2026aaiv before it faded. From a balcony the galaxy itself is small and unassuming, but the supernova on its edge stands out confidently, and frames from different nights show its brightness changing. It is the only object in the challenge shot for the event rather than for the galaxy.",
+                "distance_ly": 40000000,
+                "angular_size": "10′ × 4′",
+                "en_auto": false
+            },
+            "shooting": {
+                "sessions": 9,
+                "frames": 925,
+                "exposures": [
+                    15,
+                    30
+                ],
+                "filters": [
+                    "Без фільтра"
+                ],
+                "telescopes": [
+                    "DWARF Mini"
+                ],
+                "nights_by_month": {
+                    "2026-09": 4,
+                    "2026-10": 5
+                },
+                "night_dates": [
+                    "2026-09-12",
+                    "2026-09-17",
+                    "2026-09-19",
+                    "2026-09-24",
+                    "2026-10-01",
+                    "2026-10-10",
+                    "2026-10-11",
+                    "2026-10-19",
+                    "2026-10-21"
+                ],
+                "longest_night_sec": 3240,
+                "longest_night": "2026-09-19"
+            },
+            "photo": {
+                "title": "Справжня наука · новина: Swift завершив роботу",
+                "img": "img/c-30.jpg",
+                "thumb": "img/c-30_t.jpg",
+                "webp": "img/c-30.webp",
+                "thumb_webp": "img/c-30_t.webp",
+                "w": 1600,
+                "h": 1000,
+                "date": "2026-10-30",
+                "astrobin": null
+            },
+            "flyby": {
+                "loop": "vid/c-30.mp4",
+                "poster": "vid/c-30.jpg",
+                "w": 540,
+                "h": 816,
+                "youtube": "https://www.youtube.com/shorts/KYXbeiYIsd0",
+                "tiktok": "https://www.tiktok.com/@nebo_blyzhche/video/7713659080455261460"
+            },
+            "difficulty": "hard",
+            "target_min": 480,
+            "percent": 12,
+            "status": "progress"
+        },
+        {
             "id": 77,
             "slug": "m-74",
             "designation": "M 74",
@@ -2940,7 +2945,7 @@
             "photo": null,
             "difficulty": "normal",
             "target_min": 300,
-            "percent": 11,
+            "percent": 8,
             "status": "progress"
         },
         {
@@ -3771,10 +3776,10 @@
             "name": "Сонце",
             "type": "sun",
             "constellation": null,
-            "nights": 25,
-            "integration_sec": 14,
+            "nights": 26,
+            "integration_sec": 15,
             "first": "2026-08-20",
-            "last": "2026-12-02",
+            "last": "2026-12-06",
             "text": {
                 "description_uk": "Сонце, єдина зоря, яку можна розглядати зблизька. Через сонячний фільтр на диску видно плями, темні ділянки з сильним магнітним полем, трохи холодніші за решту поверхні, та світлі факели біля краю. Кількість плям росте і спадає приблизно одинадцятирічним циклом, і зараз активність висока, тож диск рідко буває порожнім. Знімати Сонце можна лише через спеціальний фільтр, який пропускає менше тисячної частки світла.",
                 "description_en": "The Sun, the only star we can look at up close. Through a solar filter the disk shows spots, dark regions with strong magnetic fields slightly cooler than the rest of the surface, and bright faculae near the limb. The number of spots rises and falls in a cycle of roughly eleven years, and activity is high right now, so the disk is rarely empty. The Sun may only be photographed through a special filter that passes less than a thousandth of the light.",
@@ -3785,8 +3790,8 @@
                 "en_auto": false
             },
             "shooting": {
-                "sessions": 40,
-                "frames": 4241,
+                "sessions": 41,
+                "frames": 4391,
                 "exposures": [
                     0.0005,
                     0.002,
@@ -3810,7 +3815,7 @@
                     "2026-09": 6,
                     "2026-10": 8,
                     "2026-11": 9,
-                    "2026-12": 1
+                    "2026-12": 2
                 },
                 "night_dates": [
                     "2026-08-19",
@@ -3837,7 +3842,8 @@
                     "2026-11-21",
                     "2026-11-23",
                     "2026-11-30",
-                    "2026-12-01"
+                    "2026-12-01",
+                    "2026-12-05"
                 ],
                 "longest_night_sec": 4,
                 "longest_night": "2026-10-19"
@@ -4041,7 +4047,7 @@
                 "status": "captured",
                 "percent": 100,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": "m1"
             },
             {
@@ -4061,7 +4067,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": "m-3"
             },
             {
@@ -4161,7 +4167,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": "m13"
             },
             {
@@ -4361,7 +4367,7 @@
                 "status": "captured",
                 "percent": 100,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": "m33"
             },
             {
@@ -4371,7 +4377,7 @@
                 "status": "captured",
                 "percent": 100,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": "m34"
             },
             {
@@ -4381,7 +4387,7 @@
                 "status": "captured",
                 "percent": 100,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": "m35"
             },
             {
@@ -4391,7 +4397,7 @@
                 "status": "captured",
                 "percent": 100,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": "m36"
             },
             {
@@ -4401,7 +4407,7 @@
                 "status": "captured",
                 "percent": 100,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": "m37"
             },
             {
@@ -4411,7 +4417,7 @@
                 "status": "captured",
                 "percent": 100,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": "m38"
             },
             {
@@ -4431,7 +4437,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": null
             },
             {
@@ -4441,7 +4447,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": "m-41"
             },
             {
@@ -4451,7 +4457,7 @@
                 "status": "captured",
                 "percent": 100,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": "m42"
             },
             {
@@ -4461,7 +4467,7 @@
                 "status": "captured",
                 "percent": 100,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": "m42"
             },
             {
@@ -4471,7 +4477,7 @@
                 "status": "captured",
                 "percent": 100,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": "m44"
             },
             {
@@ -4481,7 +4487,7 @@
                 "status": "captured",
                 "percent": 100,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": "m45"
             },
             {
@@ -4491,7 +4497,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": "m-46"
             },
             {
@@ -4501,7 +4507,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": null
             },
             {
@@ -4511,7 +4517,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": "m-48"
             },
             {
@@ -4521,7 +4527,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": null
             },
             {
@@ -4531,7 +4537,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": "m-50"
             },
             {
@@ -4541,7 +4547,7 @@
                 "status": "captured",
                 "percent": 100,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": "m51"
             },
             {
@@ -4561,7 +4567,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": "m-53"
             },
             {
@@ -4611,7 +4617,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": null
             },
             {
@@ -4621,7 +4627,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": null
             },
             {
@@ -4631,7 +4637,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": null
             },
             {
@@ -4641,7 +4647,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": null
             },
             {
@@ -4661,7 +4667,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": "m63"
             },
             {
@@ -4671,7 +4677,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": null
             },
             {
@@ -4681,7 +4687,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": "m65"
             },
             {
@@ -4691,7 +4697,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": "m65"
             },
             {
@@ -4701,7 +4707,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": null
             },
             {
@@ -4771,7 +4777,7 @@
                 "status": "progress",
                 "percent": 36,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": "m-74"
             },
             {
@@ -4801,7 +4807,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": null
             },
             {
@@ -4811,7 +4817,7 @@
                 "status": "captured",
                 "percent": 100,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": "m78"
             },
             {
@@ -4821,7 +4827,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": "m-79"
             },
             {
@@ -4841,7 +4847,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": true,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": "m-81"
             },
             {
@@ -4851,7 +4857,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": true,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": null
             },
             {
@@ -4871,7 +4877,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": null
             },
             {
@@ -4881,7 +4887,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": null
             },
             {
@@ -4891,7 +4897,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": null
             },
             {
@@ -4901,7 +4907,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": null
             },
             {
@@ -4911,7 +4917,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": null
             },
             {
@@ -4921,7 +4927,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": null
             },
             {
@@ -4931,7 +4937,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": null
             },
             {
@@ -4941,7 +4947,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": null
             },
             {
@@ -4951,7 +4957,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": null
             },
             {
@@ -4961,7 +4967,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": null
             },
             {
@@ -4971,7 +4977,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": null
             },
             {
@@ -4981,7 +4987,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": "m-95"
             },
             {
@@ -4991,7 +4997,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": null
             },
             {
@@ -5001,7 +5007,7 @@
                 "status": "captured",
                 "percent": 100,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": "m-97"
             },
             {
@@ -5011,7 +5017,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": null
             },
             {
@@ -5021,7 +5027,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": null
             },
             {
@@ -5031,7 +5037,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": null
             },
             {
@@ -5041,7 +5047,7 @@
                 "status": "progress",
                 "percent": 100,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": "m101"
             },
             {
@@ -5051,7 +5057,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": null
             },
             {
@@ -5071,7 +5077,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": null
             },
             {
@@ -5081,7 +5087,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": null
             },
             {
@@ -5091,7 +5097,7 @@
                 "status": "captured",
                 "percent": 100,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": "m106"
             },
             {
@@ -5111,7 +5117,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": null
             },
             {
@@ -5121,7 +5127,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-06",
+                "season_from": "2026-12-07",
                 "slug": "m-109"
             },
             {
@@ -12260,20 +12266,105 @@
                 "wind": 3.5,
                 "humidity": 78
             }
+        },
+        {
+            "date": "2026-12-06",
+            "sessions": [
+                {
+                    "slug": "sonce",
+                    "designation": null,
+                    "name": "Сонце",
+                    "type": "sun",
+                    "solar": true,
+                    "day": true,
+                    "start": "11:23",
+                    "end": "11:28",
+                    "exposure": 0.004,
+                    "filter": "Сонячний ND",
+                    "taken": 150,
+                    "stacked": 150,
+                    "sec": 1,
+                    "mosaic": false,
+                    "photo": false
+                },
+                {
+                    "slug": "ic-2177",
+                    "designation": "IC 2177",
+                    "name": "Туманність Чайка",
+                    "type": "nebula",
+                    "solar": false,
+                    "day": false,
+                    "start": "22:16",
+                    "end": "23:55",
+                    "exposure": 120,
+                    "filter": "Без фільтра",
+                    "taken": 44,
+                    "stacked": 39,
+                    "sec": 4680,
+                    "mosaic": false,
+                    "photo": false
+                },
+                {
+                    "slug": "ngc-2359",
+                    "designation": "NGC 2359",
+                    "name": "Емісійна туманність",
+                    "type": "nebula",
+                    "solar": false,
+                    "day": false,
+                    "start": "00:01",
+                    "end": "02:41",
+                    "exposure": 120,
+                    "filter": "Без фільтра",
+                    "taken": 72,
+                    "stacked": 49,
+                    "sec": 5880,
+                    "mosaic": false,
+                    "photo": false
+                },
+                {
+                    "slug": "m101",
+                    "designation": "M 101",
+                    "name": "Галактика Вертушка",
+                    "type": "galaxy",
+                    "solar": false,
+                    "day": false,
+                    "start": "02:47",
+                    "end": "06:00",
+                    "exposure": 60,
+                    "filter": "Без фільтра",
+                    "taken": 175,
+                    "stacked": 170,
+                    "sec": 10200,
+                    "mosaic": false,
+                    "photo": false
+                }
+            ],
+            "moon": {
+                "illumination": 4,
+                "phase": "waning_crescent",
+                "waxing": false
+            },
+            "weather": {
+                "verdict": "clear",
+                "cloud": 1,
+                "temp_min": -11.5,
+                "wind": 2.2,
+                "humidity": 80
+            }
         }
     ],
     "science_totals": {
-        "observations": 1413,
+        "observations": 1422,
         "objects": 92,
         "curves": 29,
-        "nights": 25,
+        "nights": 26,
         "first": "2026-08-20",
-        "last": "2026-12-01",
+        "last": "2026-12-06",
         "obscodes": [
             "KTFA"
         ],
         "by_program": {
-            "aavso": 1413
+            "aavso": 1422
         },
         "by_kind": {
             "variable": 91,
