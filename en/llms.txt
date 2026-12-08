@@ -2,7 +2,7 @@
 
 > Nebulae, galaxies and Messier objects shot with a DWARF Mini smart telescope from a light-polluted city balcony in Ukraine: real results, hours of light and night logs.
 
-Personal astrophotography site by Kostia: deep-sky objects shot with a DWARF Mini smart telescope from a city balcony in Ukraine (only the eastern half of the sky is visible, light-polluted city sky). The site is rebuilt automatically after each night of shooting. Challenge: 6 of 67 objects captured, 81 nights, 213.7 h of deep-sky light. Messier: 20 of 100 reachable captured. Last update: 2026-12-07. All images are the author's own; the Telegram channel is in Ukrainian.
+Personal astrophotography site by Kostia: deep-sky objects shot with a DWARF Mini smart telescope from a city balcony in Ukraine (only the eastern half of the sky is visible, light-polluted city sky). The site is rebuilt automatically after each night of shooting. Challenge: 6 of 67 objects captured, 81 nights, 213.7 h of deep-sky light. Messier: 21 of 100 reachable captured. Last update: 2026-12-08. All images are the author's own; the Telegram channel is in Ukrainian.
 
 ## Main pages
 
@@ -22,8 +22,8 @@ Personal astrophotography site by Kostia: deep-sky objects shot with a DWARF Min
 
 ## Captured
 
-- NGC 2359: Nebula, Canis Major, 7 h of light over 6 nights
-- IC 2177: Nebula, Monoceros, 4 h 32 min of light over 3 nights
+- [NGC 2359](https://neboblyzhche.com/en/ngc-2359/): Nebula, Canis Major, 7 h of light over 6 nights
+- [IC 2177](https://neboblyzhche.com/en/ic-2177/): Nebula, Monoceros, 4 h 32 min of light over 3 nights
 - [M 67](https://neboblyzhche.com/en/m67/): Cluster, Cancer, 2 h 59 min of light over 2 nights
 - [Rosette Nebula · C 50](https://neboblyzhche.com/en/ngc-2244/): Nebula, Monoceros, 27 h 4 min of light over 10 nights
 - [Andromeda Galaxy · M 31](https://neboblyzhche.com/en/m31/): Galaxy, Andromeda, 4 h 53 min of light over 5 nights
@@ -37,7 +37,7 @@ Personal astrophotography site by Kostia: deep-sky objects shot with a DWARF Min
 - [M 77](https://neboblyzhche.com/en/m77/): Galaxy, 5 h 40 min of light over 3 nights, 83% of goal
 - [California Nebula · NGC 1499](https://neboblyzhche.com/en/ngc-1499/): Nebula, Perseus, 6 h 11 min of light over 4 nights, 67% of goal
 - [Galaxy M106 · M 106](https://neboblyzhche.com/en/m106/): Galaxy, Canes Venatici, 6 h 47 min of light over 4 nights, 64% of goal
-- Pinwheel Galaxy · M 101: Galaxy, Ursa Major, 7 h 33 min of light over 4 nights, 62% of goal
+- [Pinwheel Galaxy · M 101](https://neboblyzhche.com/en/m101/): Galaxy, Ursa Major, 7 h 33 min of light over 4 nights, 62% of goal
 - [Triangulum Galaxy · M 33](https://neboblyzhche.com/en/m33/): Galaxy, Triangulum, 7 h 50 min of light over 6 nights, 56% of goal
 - [Open cluster M103 · M 103](https://neboblyzhche.com/en/m103/): Cluster, Cassiopeia, 2 h 12 min of light over 3 nights, 54% of goal
 - [Beehive Cluster (Praesepe) · M 44](https://neboblyzhche.com/en/m44/): Cluster, Cancer, 1 h 32 min of light over 3 nights, 45% of goal
