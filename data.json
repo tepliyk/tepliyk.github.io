@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-09T12:10:47+02:00",
+    "generated_at": "2026-12-10T12:10:25+02:00",
     "links": {
         "telegram": "https://t.me/nebo_blyzhche",
         "astrobin": "https://app.astrobin.com/u/nebo_blyzhche",
@@ -2014,8 +2014,8 @@
                 "poster": "vid/m37.jpg",
                 "w": 540,
                 "h": 816,
-                "youtube": null,
-                "tiktok": null
+                "youtube": "https://www.youtube.com/shorts/6UVfiQznXWs",
+                "tiktok": "https://www.tiktok.com/@nebo_blyzhche/video/7717354720364334357"
             },
             "difficulty": "easy",
             "target_min": 60,
@@ -4101,7 +4101,7 @@
                 "status": "captured",
                 "percent": 100,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": "m1"
             },
             {
@@ -4121,7 +4121,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": "m-3"
             },
             {
@@ -4221,7 +4221,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": "m13"
             },
             {
@@ -4421,7 +4421,7 @@
                 "status": "captured",
                 "percent": 100,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": "m33"
             },
             {
@@ -4431,7 +4431,7 @@
                 "status": "captured",
                 "percent": 100,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": "m34"
             },
             {
@@ -4441,7 +4441,7 @@
                 "status": "captured",
                 "percent": 100,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": "m35"
             },
             {
@@ -4451,7 +4451,7 @@
                 "status": "captured",
                 "percent": 100,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": "m36"
             },
             {
@@ -4461,7 +4461,7 @@
                 "status": "captured",
                 "percent": 100,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": "m37"
             },
             {
@@ -4471,7 +4471,7 @@
                 "status": "captured",
                 "percent": 100,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": "m38"
             },
             {
@@ -4491,7 +4491,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": null
             },
             {
@@ -4501,7 +4501,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": "m-41"
             },
             {
@@ -4511,7 +4511,7 @@
                 "status": "captured",
                 "percent": 100,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": "m42"
             },
             {
@@ -4521,7 +4521,7 @@
                 "status": "captured",
                 "percent": 100,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": "m42"
             },
             {
@@ -4531,7 +4531,7 @@
                 "status": "captured",
                 "percent": 100,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": "m44"
             },
             {
@@ -4541,7 +4541,7 @@
                 "status": "captured",
                 "percent": 100,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": "m45"
             },
             {
@@ -4551,7 +4551,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": "m-46"
             },
             {
@@ -4561,7 +4561,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": null
             },
             {
@@ -4571,7 +4571,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": "m-48"
             },
             {
@@ -4581,7 +4581,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": null
             },
             {
@@ -4591,7 +4591,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": "m-50"
             },
             {
@@ -4601,7 +4601,7 @@
                 "status": "captured",
                 "percent": 100,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": "m51"
             },
             {
@@ -4621,7 +4621,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": "m-53"
             },
             {
@@ -4671,7 +4671,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": null
             },
             {
@@ -4681,7 +4681,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": null
             },
             {
@@ -4691,7 +4691,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": null
             },
             {
@@ -4701,7 +4701,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": null
             },
             {
@@ -4721,7 +4721,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": "m63"
             },
             {
@@ -4731,7 +4731,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": null
             },
             {
@@ -4741,7 +4741,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": "m65"
             },
             {
@@ -4751,7 +4751,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": "m65"
             },
             {
@@ -4761,7 +4761,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": null
             },
             {
@@ -4831,7 +4831,7 @@
                 "status": "progress",
                 "percent": 36,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": "m-74"
             },
             {
@@ -4861,7 +4861,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": null
             },
             {
@@ -4871,7 +4871,7 @@
                 "status": "captured",
                 "percent": 100,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": "m78"
             },
             {
@@ -4881,7 +4881,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": "m-79"
             },
             {
@@ -4901,7 +4901,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": true,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": "m-81"
             },
             {
@@ -4911,7 +4911,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": true,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": null
             },
             {
@@ -4931,7 +4931,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": null
             },
             {
@@ -4941,7 +4941,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": null
             },
             {
@@ -4951,7 +4951,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": null
             },
             {
@@ -4961,7 +4961,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": null
             },
             {
@@ -4971,7 +4971,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": null
             },
             {
@@ -4981,7 +4981,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": null
             },
             {
@@ -4991,7 +4991,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": null
             },
             {
@@ -5001,7 +5001,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": null
             },
             {
@@ -5011,7 +5011,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": null
             },
             {
@@ -5021,7 +5021,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": null
             },
             {
@@ -5031,7 +5031,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": null
             },
             {
@@ -5041,7 +5041,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": "m-95"
             },
             {
@@ -5051,7 +5051,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": null
             },
             {
@@ -5061,7 +5061,7 @@
                 "status": "captured",
                 "percent": 100,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": "m-97"
             },
             {
@@ -5071,7 +5071,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": null
             },
             {
@@ -5081,7 +5081,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": null
             },
             {
@@ -5091,7 +5091,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": null
             },
             {
@@ -5101,7 +5101,7 @@
                 "status": "captured",
                 "percent": 100,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": "m101"
             },
             {
@@ -5111,7 +5111,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": null
             },
             {
@@ -5131,7 +5131,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": null
             },
             {
@@ -5141,7 +5141,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": null
             },
             {
@@ -5151,7 +5151,7 @@
                 "status": "captured",
                 "percent": 100,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": "m106"
             },
             {
@@ -5171,7 +5171,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": null
             },
             {
@@ -5181,7 +5181,7 @@
                 "status": "todo",
                 "percent": 0,
                 "uncertain": false,
-                "season_from": "2026-12-09",
+                "season_from": "2026-12-10",
                 "slug": "m-109"
             },
             {
